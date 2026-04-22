@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="h3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00b894"/><stop offset="100%" stop-color="#38ada9"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f1f3f4"/>
+  <rect width="400" height="32" rx="10" fill="#e2e5e9"/>
+  <rect y="22" width="400" height="10" fill="#e2e5e9"/>
+  <circle cx="16" cy="16" r="5" fill="#ff5f57"/>
+  <circle cx="32" cy="16" r="5" fill="#ffbd2e"/>
+  <circle cx="48" cy="16" r="5" fill="#28c840"/>
+  <rect x="70" y="10" width="220" height="12" rx="6" fill="#fff" opacity=".8"/>
+  <text x="100" y="20" font-family="Arial" font-size="7" fill="#888">nexoraweb.space/association</text>
+  <!-- Nav white -->
+  <rect y="32" width="400" height="28" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <rect x="12" y="40" width="40" height="8" rx="2" fill="#00b894" opacity=".8"/>
+  <rect x="200" y="42" width="28" height="6" rx="2" fill="#ddd"/>
+  <rect x="235" y="42" width="28" height="6" rx="2" fill="#ddd"/>
+  <rect x="350" y="38" width="38" height="14" rx="7" fill="#00b894"/>
+  <!-- Hero green -->
+  <rect y="60" width="400" height="80" fill="url(#h3)"/>
+  <text x="200" y="90" font-family="Arial" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">جمعيتنا — من أجل مجتمع أفضل</text>
+  <text x="200" y="107" font-family="Arial" font-size="8" fill="rgba(255,255,255,.8)" text-anchor="middle">تعليم • بيئة • إدماج اجتماعي</text>
+  <rect x="162" y="118" width="76" height="16" rx="8" fill="rgba(255,255,255,.25)"/>
+  <text x="172" y="129" font-family="Arial" font-size="7" fill="#fff">انضم إلينا</text>
+  <!-- Content blocks -->
+  <rect y="140" width="400" height="110" fill="#fff"/>
+  <text x="200" y="162" font-family="Arial" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">أنشطتنا</text>
+  <rect x="20" y="170" width="105" height="65" rx="8" fill="#f0fdf9"/>
+  <text x="72" y="195" font-family="Arial" font-size="14" text-anchor="middle">📚</text>
+  <rect x="35" y="205" width="75" height="6" rx="2" fill="#ddd"/>
+  <rect x="40" y="215" width="65" height="5" rx="2" fill="#eee"/>
+  <rect x="147" y="170" width="105" height="65" rx="8" fill="#f0fdf9"/>
+  <text x="200" y="195" font-family="Arial" font-size="14" text-anchor="middle">🌿</text>
+  <rect x="162" y="205" width="75" height="6" rx="2" fill="#ddd"/>
+  <rect x="167" y="215" width="65" height="5" rx="2" fill="#eee"/>
+  <rect x="274" y="170" width="105" height="65" rx="8" fill="#f0fdf9"/>
+  <text x="326" y="195" font-family="Arial" font-size="14" text-anchor="middle">🤝</text>
+  <rect x="289" y="205" width="75" height="6" rx="2" fill="#ddd"/>
+  <rect x="294" y="215" width="65" height="5" rx="2" fill="#eee"/>
+</svg>

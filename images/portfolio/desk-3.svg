@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="d3side" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2c1654"/><stop offset="100%" stop-color="#4a235a"/></linearGradient>
+    <linearGradient id="d3prog1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38ada9"/><stop offset="100%" stop-color="#0a3d62"/></linearGradient>
+    <linearGradient id="d3prog2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f0932b"/><stop offset="100%" stop-color="#e55039"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="8" fill="#f0f2f5"/>
+  <!-- Title bar -->
+  <rect width="400" height="26" rx="8" fill="url(#d3side)"/>
+  <rect y="18" width="400" height="8" fill="#2c1654"/>
+  <circle cx="12" cy="13" r="5" fill="#ff5f57"/>
+  <circle cx="26" cy="13" r="5" fill="#ffbd2e"/>
+  <circle cx="40" cy="13" r="5" fill="#28c840"/>
+  <text x="200" y="17" font-family="Arial" font-size="7" fill="rgba(255,255,255,.7)" text-anchor="middle">🏪 نظام إدارة المخزون والمبيعات</text>
+  <!-- Sidebar -->
+  <rect x="0" y="26" width="54" height="224" fill="url(#d3side)"/>
+  <text x="27" y="50" font-family="Arial" font-size="9" text-anchor="middle">🏠</text>
+  <text x="27" y="70" font-family="Arial" font-size="9" text-anchor="middle">📦</text>
+  <rect x="4" y="76" width="46" height="18" rx="4" fill="rgba(255,255,255,.15)"/>
+  <text x="27" y="89" font-family="Arial" font-size="9" text-anchor="middle">🛒</text>
+  <text x="27" y="110" font-family="Arial" font-size="9" text-anchor="middle">💰</text>
+  <text x="27" y="130" font-family="Arial" font-size="9" text-anchor="middle">👥</text>
+  <text x="27" y="150" font-family="Arial" font-size="9" text-anchor="middle">📊</text>
+  <text x="27" y="170" font-family="Arial" font-size="9" text-anchor="middle">⚙️</text>
+  <!-- Top stats -->
+  <rect x="62" y="32" width="74" height="36" rx="5" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="99" y="43" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">مبيعات اليوم</text>
+  <text x="99" y="58" font-family="Arial" font-size="11" font-weight="bold" fill="#2c1654" text-anchor="middle">4,320 DH</text>
+  <rect x="142" y="32" width="74" height="36" rx="5" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="179" y="43" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">أصناف المخزون</text>
+  <text x="179" y="58" font-family="Arial" font-size="11" font-weight="bold" fill="#38ada9" text-anchor="middle">247</text>
+  <rect x="222" y="32" width="74" height="36" rx="5" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="259" y="43" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">تحذيرات النفاد</text>
+  <text x="259" y="58" font-family="Arial" font-size="11" font-weight="bold" fill="#e55039" text-anchor="middle">6 ⚠️</text>
+  <rect x="302" y="32" width="90" height="36" rx="5" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="347" y="43" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">فواتير هذا الشهر</text>
+  <text x="347" y="58" font-family="Arial" font-size="11" font-weight="bold" fill="#f0932b" text-anchor="middle">38</text>
+  <!-- Stock table -->
+  <text x="62" y="82" font-family="Arial" font-size="7" font-weight="bold" fill="#333">حالة المخزون</text>
+  <rect x="62" y="86" width="200" height="12" rx="3" fill="#f7f8fa"/>
+  <text x="70" y="95" font-family="Arial" font-size="5" fill="#888">المنتج</text>
+  <text x="140" y="95" font-family="Arial" font-size="5" fill="#888">الكمية</text>
+  <text x="175" y="95" font-family="Arial" font-size="5" fill="#888">الحد الأدنى</text>
+  <text x="222" y="95" font-family="Arial" font-size="5" fill="#888">الحالة</text>
+  <!-- Rows -->
+  <rect x="62" y="98" width="200" height="13" fill="#fff" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="70" y="107" font-family="Arial" font-size="5" fill="#333">زيت زيتون 1L</text>
+  <text x="148" y="107" font-family="Arial" font-size="5" fill="#333">145</text>
+  <text x="185" y="107" font-family="Arial" font-size="5" fill="#333">50</text>
+  <rect x="216" y="100" width="38" height="8" rx="4" fill="#d4edda"/>
+  <text x="235" y="106" font-family="Arial" font-size="4" fill="#155724" text-anchor="middle">جيد ✓</text>
+
+  <rect x="62" y="111" width="200" height="13" fill="#f9f9f9" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="70" y="120" font-family="Arial" font-size="5" fill="#333">سكر 2kg</text>
+  <text x="148" y="120" font-family="Arial" font-size="5" fill="#f0932b" font-weight="bold">18</text>
+  <text x="185" y="120" font-family="Arial" font-size="5" fill="#333">20</text>
+  <rect x="216" y="113" width="38" height="8" rx="4" fill="#fff3cd"/>
+  <text x="235" y="119" font-family="Arial" font-size="4" fill="#856404" text-anchor="middle">ناقص ⚠️</text>
+
+  <rect x="62" y="124" width="200" height="13" fill="#fff" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="70" y="133" font-family="Arial" font-size="5" fill="#333">دقيق 5kg</text>
+  <text x="148" y="133" font-family="Arial" font-size="5" fill="#e55039" font-weight="bold">4</text>
+  <text x="185" y="133" font-family="Arial" font-size="5" fill="#333">15</text>
+  <rect x="216" y="126" width="38" height="8" rx="4" fill="#f8d7da"/>
+  <text x="235" y="132" font-family="Arial" font-size="4" fill="#721c24" text-anchor="middle">نفد تقريباً</text>
+
+  <rect x="62" y="137" width="200" height="13" fill="#f9f9f9" stroke="#f0f0f0" stroke-width="1"/>
+  <text x="70" y="146" font-family="Arial" font-size="5" fill="#333">شاي أخضر 500g</text>
+  <text x="148" y="146" font-family="Arial" font-size="5" fill="#333">87</text>
+  <text x="185" y="146" font-family="Arial" font-size="5" fill="#333">30</text>
+  <rect x="216" y="139" width="38" height="8" rx="4" fill="#d4edda"/>
+  <text x="235" y="145" font-family="Arial" font-size="4" fill="#155724" text-anchor="middle">جيد ✓</text>
+
+  <!-- Revenue chart right panel -->
+  <rect x="270" y="74" width="122" height="100" rx="6" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="280" y="86" font-family="Arial" font-size="6" font-weight="bold" fill="#333">المبيعات — 7 أيام</text>
+  <!-- Mini bar chart -->
+  <rect x="278" y="128" width="10" height="35" rx="2" fill="url(#d3prog1)" opacity=".7"/>
+  <rect x="292" y="118" width="10" height="45" rx="2" fill="url(#d3prog1)"/>
+  <rect x="306" y="123" width="10" height="40" rx="2" fill="url(#d3prog2)" opacity=".8"/>
+  <rect x="320" y="111" width="10" height="52" rx="2" fill="url(#d3prog1)"/>
+  <rect x="334" y="120" width="10" height="43" rx="2" fill="url(#d3prog1)" opacity=".9"/>
+  <rect x="348" y="108" width="10" height="55" rx="2" fill="url(#d3prog2)"/>
+  <rect x="362" y="105" width="10" height="58" rx="2" fill="url(#d3prog2)"/>
+  <line x1="278" y1="163" x2="375" y2="163" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="283" y="171" font-family="Arial" font-size="4" fill="#aaa">أح</text>
+  <text x="297" y="171" font-family="Arial" font-size="4" fill="#aaa">إث</text>
+  <text x="311" y="171" font-family="Arial" font-size="4" fill="#aaa">ثل</text>
+  <text x="325" y="171" font-family="Arial" font-size="4" fill="#aaa">أر</text>
+  <text x="339" y="171" font-family="Arial" font-size="4" fill="#aaa">خم</text>
+  <text x="353" y="171" font-family="Arial" font-size="4" fill="#aaa">جم</text>
+  <text x="367" y="171" font-family="Arial" font-size="4" fill="#aaa">سب</text>
+  <!-- Bottom panel: latest sales -->
+  <rect x="62" y="158" width="200" height="82" rx="6" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="72" y="170" font-family="Arial" font-size="6" font-weight="bold" fill="#333">آخر المبيعات</text>
+  <text x="72" y="184" font-family="Arial" font-size="5" fill="#555">13:42 — زيت × 2، شاي × 1 → 95 DH</text>
+  <text x="72" y="196" font-family="Arial" font-size="5" fill="#555">13:15 — دقيق × 1، سكر × 3 → 67 DH</text>
+  <text x="72" y="208" font-family="Arial" font-size="5" fill="#555">12:50 — زيت × 5، شاي × 2 → 220 DH</text>
+  <text x="72" y="220" font-family="Arial" font-size="5" fill="#555">12:30 — سكر × 10 → 130 DH</text>
+  <rect x="72" y="226" width="82" height="10" rx="5" fill="#2c1654"/>
+  <text x="113" y="233" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">+ فاتورة جديدة</text>
+  <!-- Stock progress bars right bottom -->
+  <rect x="270" y="182" width="122" height="58" rx="6" fill="#fff" stroke="#e8eaed" stroke-width="1"/>
+  <text x="280" y="193" font-family="Arial" font-size="6" font-weight="bold" fill="#333">امتلاء المخزون</text>
+  <text x="280" y="205" font-family="Arial" font-size="5" fill="#555">زيت</text>
+  <rect x="302" y="200" width="80" height="5" rx="2" fill="#e0e0e0"/>
+  <rect x="302" y="200" width="58" height="5" rx="2" fill="url(#d3prog1)"/>
+  <text x="280" y="217" font-family="Arial" font-size="5" fill="#555">سكر</text>
+  <rect x="302" y="212" width="80" height="5" rx="2" fill="#e0e0e0"/>
+  <rect x="302" y="212" width="14" height="5" rx="2" fill="url(#d3prog2)"/>
+  <text x="280" y="229" font-family="Arial" font-size="5" fill="#555">دقيق</text>
+  <rect x="302" y="224" width="80" height="5" rx="2" fill="#e0e0e0"/>
+  <rect x="302" y="224" width="4" height="5" rx="2" fill="#e55039"/>
+</svg>

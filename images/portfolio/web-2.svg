@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="h2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1a2e"/><stop offset="100%" stop-color="#16213e"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f1f3f4"/>
+  <rect width="400" height="32" rx="10" fill="#e2e5e9"/>
+  <rect y="22" width="400" height="10" fill="#e2e5e9"/>
+  <circle cx="16" cy="16" r="5" fill="#ff5f57"/>
+  <circle cx="32" cy="16" r="5" fill="#ffbd2e"/>
+  <circle cx="48" cy="16" r="5" fill="#28c840"/>
+  <rect x="70" y="10" width="220" height="12" rx="6" fill="#fff" opacity=".8"/>
+  <text x="100" y="20" font-family="Arial" font-size="7" fill="#888">nexoraweb.space/services</text>
+  <!-- Navbar dark -->
+  <rect y="32" width="400" height="28" fill="#1a1a2e"/>
+  <rect x="12" y="40" width="45" height="8" rx="2" fill="#38ada9" opacity=".9"/>
+  <rect x="180" y="42" width="28" height="6" rx="2" fill="rgba(255,255,255,.3)"/>
+  <rect x="215" y="42" width="28" height="6" rx="2" fill="rgba(255,255,255,.3)"/>
+  <rect x="250" y="42" width="28" height="6" rx="2" fill="rgba(255,255,255,.3)"/>
+  <rect x="350" y="38" width="38" height="14" rx="7" fill="#38ada9"/>
+  <!-- Hero dark -->
+  <rect y="60" width="400" height="90" fill="url(#h2)"/>
+  <text x="20" y="88" font-family="Arial" font-size="12" font-weight="bold" fill="#fff">خدمات رقمية لمشروعك</text>
+  <text x="20" y="103" font-family="Arial" font-size="8" fill="rgba(255,255,255,.6)">موقع • فيديو • تطبيق • استشارة</text>
+  <rect x="20" y="113" width="65" height="18" rx="9" fill="#38ada9"/>
+  <text x="28" y="125" font-family="Arial" font-size="7" fill="#fff">تواصل معنا الآن</text>
+  <!-- 3 service cards -->
+  <rect x="12" y="162" width="115" height="76" rx="8" fill="#fff"/>
+  <rect x="20" y="172" width="24" height="24" rx="6" fill="#74b9ff" opacity=".3"/>
+  <text x="24" y="188" font-family="Arial" font-size="10">🌐</text>
+  <rect x="20" y="200" width="60" height="6" rx="2" fill="#ddd"/>
+  <rect x="20" y="210" width="80" height="5" rx="2" fill="#eee"/>
+  <rect x="20" y="218" width="80" height="5" rx="2" fill="#eee"/>
+  <rect x="142" y="162" width="115" height="76" rx="8" fill="#fff"/>
+  <rect x="150" y="172" width="24" height="24" rx="6" fill="#fd79a8" opacity=".3"/>
+  <text x="154" y="188" font-family="Arial" font-size="10">🎬</text>
+  <rect x="150" y="200" width="60" height="6" rx="2" fill="#ddd"/>
+  <rect x="150" y="210" width="80" height="5" rx="2" fill="#eee"/>
+  <rect x="150" y="218" width="80" height="5" rx="2" fill="#eee"/>
+  <rect x="272" y="162" width="115" height="76" rx="8" fill="#fff"/>
+  <rect x="280" y="172" width="24" height="24" rx="6" fill="#55efc4" opacity=".3"/>
+  <text x="284" y="188" font-family="Arial" font-size="10">📱</text>
+  <rect x="280" y="200" width="60" height="6" rx="2" fill="#ddd"/>
+  <rect x="280" y="210" width="80" height="5" rx="2" fill="#eee"/>
+  <rect x="280" y="218" width="80" height="5" rx="2" fill="#eee"/>
+</svg>

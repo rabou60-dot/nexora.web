@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="خدمات رقمية احترافية بأثمنة مناسبة — مواقع إليكترونية، فيديوهات إشهارية، تطبيقات، واستشارات" />
+  <title data-i18n="page-title">nexoraweb — خدمات رقمية احترافية</title>
+  <link rel="icon" type="image/svg+xml" href="images/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+  <header id="header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo" aria-label="nexoraweb">
+        <img src="images/logo.svg" alt="nexoraweb" class="logo-img" width="160" height="38">
+      </a>
+
+      <nav id="nav">
+        <ul class="nav-list">
+          <li><a href="#services"  class="nav-link" data-i18n="nav-services">الخدمات</a></li>
+          <li><a href="#about"     class="nav-link" data-i18n="nav-about">علينا</a></li>
+          <li><a href="#blog"      class="nav-link" data-i18n="nav-blog">البلوك</a></li>
+          <li><a href="#payment"   class="nav-link" data-i18n="nav-payment">الخلاص</a></li>
+          <li>
+            <a href="https://wa.me/212669664425" target="_blank" class="nav-link nav-wa" data-i18n="nav-contact">
+              <i class="fab fa-whatsapp"></i> تواصل معانا
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="lang-bar">
+        <button class="lang-btn active" data-lang="ar">عربية</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-anim"></div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="hero-badge">🚀 خدمات رقمية احترافية من المغرب</div>
+      <h1 class="hero-title">
+        <span data-i18n="hero-title-1">بغيتي تكبر مشروعك؟</span><br>
+        <span class="highlight" data-i18n="hero-title-2">حنا هنا باش نعاونوك!</span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero-sub">
+        موقع إليكتروني، فيديو إشهاري، تطبيق بسيط أو استشارة —<br>
+        كيفما كانت حاجتك، عندنا الحل بتمن معقول
+      </p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/212669664425" target="_blank" class="btn btn-wa btn-lg">
+          <i class="fab fa-whatsapp"></i>
+          <span data-i18n="hero-cta-main">ابدأ دابا على واتساب</span>
+        </a>
+        <a href="#services" class="btn btn-ghost btn-lg">
+          <span data-i18n="hero-cta-sec">شوف الخدمات</span>
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num"><span class="counter" data-target="50">0</span>+</div>
+          <div class="stat-lbl" data-i18n="stat-projects">مشروع منجز</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-num"><span class="counter" data-target="30">0</span>+</div>
+          <div class="stat-lbl" data-i18n="stat-clients">كليان راضي</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat-num"><span class="counter" data-target="3">0</span>+</div>
+          <div class="stat-lbl" data-i18n="stat-years">سنين خبرة</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TICKER ═══════════════════════════ -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span class="ticker-item">🌐 <strong data-i18n="tick-site">موقع إليكتروني احترافي</strong> — <span data-i18n="tick-site-p">ابتداء من 299 درهم</span></span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">🎬 <strong data-i18n="tick-video">فيديو إشهاري</strong> — <span data-i18n="tick-video-p">ابتداء من 99 درهم</span></span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">📱 <strong data-i18n="tick-app">تطبيق بسيط</strong> — <span data-i18n="tick-app-p">السعر حسب المشروع</span></span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">🏛️ <strong data-i18n="tick-assoc">الجمعيات</strong> — <span data-i18n="tick-assoc-p">موقع من 99 درهم فقط</span></span>
+      <span class="ticker-sep">⬥</span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">🌐 <strong>موقع إليكتروني احترافي</strong> — ابتداء من 299 درهم</span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">🎬 <strong>فيديو إشهاري</strong> — ابتداء من 99 درهم</span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">📱 <strong>تطبيق بسيط</strong> — السعر حسب المشروع</span>
+      <span class="ticker-sep">⬥</span>
+      <span class="ticker-item">🏛️ <strong>الجمعيات</strong> — موقع من 99 درهم فقط</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ SERVICES ═══════════════════════════ -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-i18n="sec-services-tag">خدماتنا</span>
+        <h2 class="sec-title" data-i18n="sec-services-title">شنو غادي نقدموك؟</h2>
+        <p class="sec-sub" data-i18n="sec-services-sub">كل خدمة مصممة باش تعطيك أحسن نتيجة بتمن يناسبك</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Website -->
+        <div class="s-card featured" data-aos="fade-up">
+          <div class="s-badge" data-i18n="badge-popular">⭐ الأكثر طلبا</div>
+          <div class="s-icon blue"><i class="fas fa-globe"></i></div>
+          <h3 data-i18n="s1-title">موقع إليكتروني احترافي</h3>
+          <p data-i18n="s1-desc">موقع مصقول وسريع ومتوافق مع الهاتف — يخلي كليانتك يلقاوك على النت ويتواصلو معاك بسهولة</p>
+          <ul class="s-feats">
+            <li><i class="fas fa-check"></i> <span data-i18n="s1f1">ريسبونسيف (هاتف + تابلت)</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s1f2">واتساب مدمج</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s1f3">سيو أساسي</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s1f4">تسليم سريع</span></li>
+          </ul>
+          <div class="s-price">
+            <span class="s-from" data-i18n="from">ابتداء من</span>
+            <span class="s-amount">299</span>
+            <span class="s-cur" data-i18n="dh">درهم</span>
+          </div>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت موقع إليكتروني" target="_blank" class="btn btn-primary btn-full" data-i18n="cta-order">اطلب الآن على واتساب</a>
+        </div>
+
+        <!-- Video -->
+        <div class="s-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="s-icon pink"><i class="fas fa-video"></i></div>
+          <h3 data-i18n="s2-title">فيديو إشهاري احترافي</h3>
+          <p data-i18n="s2-desc">فيديو قصير وجذاب يعرف بمشروعك ويجيب ليك كليانات جدد على واتساب وسوشيال ميديا</p>
+          <ul class="s-feats">
+            <li><i class="fas fa-check"></i> <span data-i18n="s2f1">سيناريو + مونتاج</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s2f2">موسيقى احترافية</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s2f3">مناسب للسوشيال ميديا</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s2f4">تعديلات مجانية</span></li>
+          </ul>
+          <div class="s-price">
+            <span class="s-from" data-i18n="from">ابتداء من</span>
+            <span class="s-amount">99</span>
+            <span class="s-cur" data-i18n="dh">درهم</span>
+          </div>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت فيديو إشهاري" target="_blank" class="btn btn-pink btn-full" data-i18n="cta-order">اطلب الآن على واتساب</a>
+        </div>
+
+        <!-- App -->
+        <div class="s-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="s-icon purple"><i class="fas fa-mobile-alt"></i></div>
+          <h3 data-i18n="s3-title">تطبيق بسيط</h3>
+          <p data-i18n="s3-desc">تطبيق مخصص لمشروعك — لكتالوك، خدماتك، أو إدارة كليانتك. بسيط وسهل الاستخدام</p>
+          <ul class="s-feats">
+            <li><i class="fas fa-check"></i> <span data-i18n="s3f1">واجهة مستخدم بسيطة</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s3f2">يعمل على أندرويد</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s3f3">إدارة المحتوى</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s3f4">دعم تقني مجاني لشهر</span></li>
+          </ul>
+          <div class="s-price">
+            <span class="s-amount s-custom" data-i18n="price-custom">السعر حسب المشروع</span>
+          </div>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت تطبيق بسيط" target="_blank" class="btn btn-purple btn-full" data-i18n="cta-discuss">ناقش معانا على واتساب</a>
+        </div>
+
+        <!-- Social Media Content -->
+        <div class="s-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="s-icon orange"><i class="fas fa-camera"></i></div>
+          <h3 data-i18n="s5-title">تصميم وتصوير للسوشيال ميديا</h3>
+          <p data-i18n="s5-desc">محتوى بصري احترافي لصفحاتك — بوستات، ستوريز، ريلز، وتصوير المنتجات. كل ما تحتاجه باش تجذب الانتباه</p>
+          <ul class="s-feats">
+            <li><i class="fas fa-check"></i> <span data-i18n="s5f1">بوستات + ستوريز مصممة</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s5f2">ريلز وفيديوهات قصيرة</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s5f3">تصوير احترافي للمنتجات</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s5f4">باقات شهرية متاحة</span></li>
+          </ul>
+          <div class="s-price">
+            <span class="s-from" data-i18n="from">ابتداء من</span>
+            <span class="s-amount">99</span>
+            <span class="s-cur" data-i18n="dh">درهم</span>
+          </div>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت تصميم للسوشيال ميديا" target="_blank" class="btn btn-orange btn-full" data-i18n="cta-order">اطلب الآن على واتساب</a>
+        </div>
+
+        <!-- Consulting -->
+        <div class="s-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="s-icon green"><i class="fas fa-lightbulb"></i></div>
+          <h3 data-i18n="s4-title">استشارة رقمية</h3>
+          <p data-i18n="s4-desc">مش عارف فاش تبدأ؟ كلمنا — نحللو مشروعك ونعطيوك خارطة طريق واضحة. التقييم الأول مجاني</p>
+          <ul class="s-feats">
+            <li><i class="fas fa-check"></i> <span data-i18n="s4f1">تحليل مشروعك</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s4f2">اقتراحات عملية</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s4f3">خارطة طريق رقمية</span></li>
+            <li><i class="fas fa-check"></i> <span data-i18n="s4f4">التقييم الأول مجاني</span></li>
+          </ul>
+          <div class="s-price">
+            <span class="s-amount s-free" data-i18n="price-free">مجاني</span>
+            <span class="s-cur" data-i18n="price-free-sub">التقييم الأول</span>
+          </div>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت استشارة رقمية" target="_blank" class="btn btn-green btn-full" data-i18n="cta-free">ابدأ بالمجاني دابا</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PORTFOLIO ═══════════════════════════ -->
+  <section id="portfolio" class="section section-light">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-i18n="port-tag">أعمالنا</span>
+        <h2 class="sec-title" data-i18n="port-title">أمثلة من مشاريعنا</h2>
+        <p class="sec-sub" data-i18n="port-sub">نماذج حقيقية من الأعمال التي أنجزناها لعملائنا</p>
+      </div>
+      <!-- Tabs -->
+      <div class="port-tabs">
+        <button class="port-tab active" data-tab="tab-web" data-i18n="port-tab-web">🌐 مواقع</button>
+        <button class="port-tab" data-tab="tab-video" data-i18n="port-tab-video">🎬 فيديو وسوشيال</button>
+        <button class="port-tab" data-tab="tab-app" data-i18n="port-tab-app">📱 تطبيقات</button>
+        <button class="port-tab" data-tab="tab-consult" data-i18n="port-tab-consult">💡 استشارات</button>
+      </div>
+      <!-- Tab: Websites -->
+      <div class="port-grid active" id="tab-web">
+        <div class="port-card" data-aos="fade-up">
+          <div class="port-thumb">
+            <img src="images/portfolio/web-1.svg" alt="موقع إلكتروني تجاري" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف المزيد من مواقعكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-commerce">موقع تجاري</span>
+            <h4 data-i18n="port-p1-name">متجر إلكتروني — صاحب منتوج</h4>
+            <p data-i18n="port-p1-desc">موقع كامل مع صفحة المنتجات وزر واتساب مباشر</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="port-thumb">
+            <img src="images/portfolio/web-2.svg" alt="موقع خدمات مهنية" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف المزيد من مواقعكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-service">موقع خدمات</span>
+            <h4 data-i18n="port-p2-name">موقع خدمات مهنية</h4>
+            <p data-i18n="port-p2-desc">موقع احترافي لعرض الخدمات مع نموذج تواصل</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="port-thumb">
+            <img src="images/portfolio/web-3.svg" alt="موقع جمعية" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف المزيد من مواقعكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-assoc">موقع جمعية</span>
+            <h4 data-i18n="port-p3-name">موقع جمعية اجتماعية</h4>
+            <p data-i18n="port-p3-desc">موقع بسيط وواضح يعرّف بأنشطة الجمعية</p>
+          </div>
+        </div>
+      </div>
+      <!-- Tab: Video & Social -->
+      <div class="port-grid" id="tab-video">
+        <div class="port-card" data-aos="fade-up">
+          <div class="port-thumb">
+            <img src="images/portfolio/vid-1.svg" alt="فيديو إعلاني" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من فيديوهاتكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-promo">فيديو إشهاري</span>
+            <h4 data-i18n="port-v1-name">فيديو إعلاني — منتوج محلي</h4>
+            <p data-i18n="port-v1-desc">فيديو 30 ثانية لمنتوج غذائي مع موسيقى وخطوط</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="port-thumb">
+            <img src="images/portfolio/vid-2.svg" alt="تصاميم إنستغرام" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من تصاميم السوشيال ميديا" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-social">سوشيال ميديا</span>
+            <h4 data-i18n="port-v2-name">تصاميم إنستغرام — مشروع أزياء</h4>
+            <p data-i18n="port-v2-desc">باقة بوستات وستوريز شهرية بهوية بصرية موحدة</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="port-thumb">
+            <img src="images/portfolio/vid-3.svg" alt="ريلز إعلانية" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من تصاميم السوشيال ميديا" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-reels">ريلز</span>
+            <h4 data-i18n="port-v3-name">ريلز إعلانية — مطعم</h4>
+            <p data-i18n="port-v3-desc">سلسلة ريلز قصيرة لعروض المطعم الأسبوعية</p>
+          </div>
+        </div>
+      </div>
+      <!-- Tab: Apps -->
+      <div class="port-grid" id="tab-app">
+        <!-- Banner full width -->
+        <div class="apps-gestion-banner" data-aos="fade-up">
+          <div class="apps-banner-text">
+            <h3 data-i18n="apps-banner-title">نصنع تطبيقات إدارة احترافية لجميع أنواع المشاريع</h3>
+            <p data-i18n="apps-banner-desc">سواء كان مشروعك صغيراً أو متوسطاً، نبني لك تطبيقاً يناسب طبيعة عملك تماماً — جوال أو سطح مكتب.</p>
+          </div>
+          <div class="apps-type-pills">
+            <span>🚗 وكالة كراء</span>
+            <span>💊 صيدلية</span>
+            <span>👓 بصريات</span>
+            <span>🍽️ مطعم</span>
+            <span>🎓 مدرسة / معهد</span>
+            <span>🏪 محل تجاري</span>
+            <span>🏥 عيادة</span>
+            <span>🏨 فندق</span>
+          </div>
+        </div>
+        <!-- Section label: mobile -->
+        <div class="app-section-label" data-aos="fade-up">
+          <span>📱 <span data-i18n="apps-label-mobile">تطبيقات الجوال</span></span>
+        </div>
+        <div class="port-card" data-aos="fade-up">
+          <div class="port-thumb">
+            <img src="images/portfolio/app-1.svg" alt="تطبيق وكالة كراء" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من تطبيقاتكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-app">تطبيق إدارة</span>
+            <h4 data-i18n="port-a1-name">تطبيق وكالة كراء السيارات</h4>
+            <p data-i18n="port-a1-desc">إدارة السيارات، الحجوزات، والعملاء من مكان واحد</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="port-thumb">
+            <img src="images/portfolio/app-2.svg" alt="تطبيق إدارة صيدلية" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من تطبيقاتكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-mgmt">تطبيق إدارة</span>
+            <h4 data-i18n="port-a2-name">تطبيق إدارة الصيدلية</h4>
+            <p data-i18n="port-a2-desc">متابعة المخزون، المبيعات، والوصفات الطبية بسهولة</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="port-thumb">
+            <img src="images/portfolio/app-3.svg" alt="تطبيق مركز بصريات" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من تطبيقاتكم" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-shop">تطبيق إدارة</span>
+            <h4 data-i18n="port-a3-name">تطبيق مركز البصريات</h4>
+            <p data-i18n="port-a3-desc">إدارة المواعيد، الطلبات، وإطارات النظارات</p>
+          </div>
+        </div>
+        <!-- Section label: desktop -->
+        <div class="app-section-label" data-aos="fade-up">
+          <span>🖥️ <span data-i18n="apps-label-desktop">تطبيقات سطح المكتب</span></span>
+        </div>
+        <div class="port-card" data-aos="fade-up">
+          <div class="port-thumb">
+            <img src="images/portfolio/desk-1.svg" alt="برنامج إدارة مطعم" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من برامج الإدارة" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-desktop">برنامج سطح المكتب</span>
+            <h4 data-i18n="port-d1-name">نظام إدارة المطعم</h4>
+            <p data-i18n="port-d1-desc">إدارة الطلبات، الطاولات، والمبيعات في الوقت الفعلي</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="port-thumb">
+            <img src="images/portfolio/desk-2.svg" alt="برنامج إدارة مدرسة" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من برامج الإدارة" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-desktop">برنامج سطح المكتب</span>
+            <h4 data-i18n="port-d2-name">نظام إدارة المدرسة / المعهد</h4>
+            <p data-i18n="port-d2-desc">تلاميذ، معلمون، حضور، نقط، ورسوم — كل شيء في مكان واحد</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="port-thumb">
+            <img src="images/portfolio/desk-3.svg" alt="برنامج إدارة مخزون" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت نشوف أمثلة من برامج الإدارة" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-desktop">برنامج سطح المكتب</span>
+            <h4 data-i18n="port-d3-name">نظام إدارة المخزون والمبيعات</h4>
+            <p data-i18n="port-d3-desc">مراقبة المخزون، الفواتير، والمبيعات اليومية بدقة</p>
+          </div>
+        </div>
+      </div>
+      <!-- Tab: Consulting -->
+      <div class="port-grid" id="tab-consult">
+        <div class="port-card" data-aos="fade-up">
+          <div class="port-thumb">
+            <img src="images/portfolio/con-1.svg" alt="استراتيجية رقمية" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت استشارة رقمية" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-strategy">استراتيجية رقمية</span>
+            <h4 data-i18n="port-c1-name">خارطة طريق رقمية — مشروع ناشئ</h4>
+            <p data-i18n="port-c1-desc">تحليل شامل واقتراح أولويات الحضور الرقمي</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="port-thumb">
+            <img src="images/portfolio/con-2.svg" alt="تحليلات SEO" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت استشارة رقمية" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-seo">تحسين محركات البحث</span>
+            <h4 data-i18n="port-c2-name">استشارة سيو — موقع خدمات</h4>
+            <p data-i18n="port-c2-desc">تحليل وضع الموقع وتقديم توصيات لتحسين الظهور</p>
+          </div>
+        </div>
+        <div class="port-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="port-thumb">
+            <img src="images/portfolio/con-3.svg" alt="تدقيق سوشيال ميديا" loading="lazy">
+            <div class="port-overlay"><a href="https://wa.me/212669664425?text=بغيت استشارة رقمية" target="_blank" class="btn btn-wa btn-sm" data-i18n="port-cta">عرض التفاصيل</a></div>
+          </div>
+          <div class="port-info">
+            <span class="port-cat" data-i18n="port-cat-audit">تدقيق رقمي</span>
+            <h4 data-i18n="port-c3-name">تدقيق حسابات السوشيال ميديا</h4>
+            <p data-i18n="port-c3-desc">تقييم أداء الصفحات واقتراح خطة تحسين شهرية</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════ INLINE PROMO STRIP ═════════════ -->
+  <div class="promo-strip">
+    <div class="container promo-strip-inner">
+      <div class="promo-strip-text">
+        <span class="promo-emoji">🎬</span>
+        <div>
+          <strong data-i18n="strip-title">بغيتي فيديو إشهاري لمشروعك؟</strong>
+          <span data-i18n="strip-sub">ابدأ ابتداء من 99 درهم فقط — سريع وجذاب</span>
+        </div>
+      </div>
+      <a href="https://wa.me/212669664425?text=السلام عليكم، بغيت فيديو إشهاري" target="_blank" class="btn btn-wa">
+        <i class="fab fa-whatsapp"></i>
+        <span data-i18n="strip-cta">اطلب الآن</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ═════════════════ ASSOCIATIONS ═════════════════ -->
+  <section id="associations" class="section section-dark">
+    <div class="container">
+      <div class="assoc-card" data-aos="zoom-in">
+        <div class="assoc-icon-wrap"><i class="fas fa-hands-helping"></i></div>
+        <div class="assoc-body">
+          <span class="sec-tag tag-gold" data-i18n="assoc-tag">عرض خاص</span>
+          <h2 data-i18n="assoc-title">للجمعيات ذات الطابع الاجتماعي</h2>
+          <p data-i18n="assoc-desc">
+            إيلا كانت جمعيتك تخدم للصالح العام — تعليم، بيئة، إدماج اجتماعي أو غيرو — كاين عرض خاص ليكم:
+            <strong>موقع إليكتروني كامل ابتداء من 99 درهم فقط.</strong> لأن الخدمة الاجتماعية تستاهل دعم حقيقي.
+          </p>
+          <a href="https://wa.me/212669664425?text=السلام عليكم، أنا من جمعية وبغيت نعرف على العرض الخاص" target="_blank" class="btn btn-gold">
+            <i class="fab fa-whatsapp"></i>
+            <span data-i18n="assoc-cta">تواصل معانا باش تعرف أكثر</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-left">
+          <div class="about-blob">
+            <i class="fas fa-laptop-code about-main-icon"></i>
+            <div class="float-icon fi1"><i class="fas fa-mobile-alt"></i></div>
+            <div class="float-icon fi2"><i class="fas fa-chart-line"></i></div>
+            <div class="float-icon fi3"><i class="fas fa-heart"></i></div>
+            <div class="float-icon fi4"><i class="fas fa-star"></i></div>
+          </div>
+        </div>
+        <div class="about-text" data-aos="fade-right">
+          <span class="sec-tag" data-i18n="about-tag">علينا</span>
+          <h2 class="sec-title" data-i18n="about-title">من حنا؟</h2>
+          <p data-i18n="about-p1">
+            حنا شباب مغاربة عندنا خبرة فمجال الإعلاميات. هدفنا هو نعاونو الناس لي بادية وبغات تطور مشروعها، وكذلك شباب أصحاب الأعمال الحرة.
+          </p>
+          <p data-i18n="about-p2">
+            واش كاينين شركات كبيرة فالسوق؟ نعم! ولكن عندنا ما يميزنا: <strong>نتعاملو معاك بصح</strong>، نفهمو حاجتك، ونقدم ليك جودة عالية بتمن يناسبك — مش صاحب راس المال الكبير بل أي واحد عندو مشروع وبغى يطورو.
+          </p>
+          <p data-i18n="about-p3">
+            ركزنا بزاف على الجودة فالخدمة مع تمن جد مناسب. لأن الرقمنة ماشي حكر على الكبار — كل مشروع يستاهل وجود رقمي.
+          </p>
+          <div class="values-row">
+            <div class="val-item"><i class="fas fa-star"></i><span data-i18n="val1">جودة عالية</span></div>
+            <div class="val-item"><i class="fas fa-tag"></i><span data-i18n="val2">أثمنة مناسبة</span></div>
+            <div class="val-item"><i class="fas fa-handshake"></i><span data-i18n="val3">ثقة وصدق</span></div>
+            <div class="val-item"><i class="fas fa-bolt"></i><span data-i18n="val4">تسليم سريع</span></div>
+          </div>
+          <a href="https://wa.me/212669664425" target="_blank" class="btn btn-primary">
+            <i class="fab fa-whatsapp"></i>
+            <span data-i18n="about-cta">تواصل معانا دابا</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BLOG ═══════════════════════════ -->
+  <section id="blog" class="section section-light">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-i18n="blog-tag">البلوك</span>
+        <h2 class="sec-title" data-i18n="blog-title">من عالم التيكنولوجيا</h2>
+        <p class="sec-sub" data-i18n="blog-sub">مقالات مفيدة تعاونك تفهم الرقمنة وكيفاش تخدم معاها مشروعك</p>
+      </div>
+      <div class="blog-grid">
+
+        <article class="b-card" data-aos="fade-up">
+          <div class="b-img" style="background: linear-gradient(135deg, #74b9ff, #0984e3)">
+            <i class="fas fa-globe"></i>
+            <span class="b-cat" data-i18n="cat-web">الويب</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">15 أبريل 2025</span>
+            <h3 data-i18n="b1-title">أش هو الموقع الإليكتروني؟ وعلاش تحتاجو مشروعك؟</h3>
+            <p data-i18n="b1-excerpt">في عالم دابا، الوجود على النت ماشي رفاهية — هو ضرورة. موقع إليكتروني مزيان كيعطي مشداقية لمشروعك ويخلي كليانات جدد يلقاوك بسهولة...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال الموقع الإليكتروني وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="b-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="b-img" style="background: linear-gradient(135deg, #fd79a8, #e84393)">
+            <i class="fas fa-video"></i>
+            <span class="b-cat" data-i18n="cat-video">الفيديو</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">10 أبريل 2025</span>
+            <h3 data-i18n="b2-title">فيديو إشهاري: سلاحك السري باش تزيد مبيعاتك</h3>
+            <p data-i18n="b2-excerpt">الدراسات كتوضح بلي الفيديو كيزيد التفاعل بزيادة 80٪. لأن الناس تحب تشوف أكثر ما تقرأ، وفيديو مزيان كيبقى فبالهم...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال الفيديو الإشهاري وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="b-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="b-img" style="background: linear-gradient(135deg, #55efc4, #00b894)">
+            <i class="fas fa-rocket"></i>
+            <span class="b-cat" data-i18n="cat-startup">الستارتاب</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">5 أبريل 2025</span>
+            <h3 data-i18n="b3-title">الحلول الرقمية للمشاريع الصغيرة — من أين تبدأ؟</h3>
+            <p data-i18n="b3-excerpt">صاحب مشروع صغير؟ مش لازم تصرف الكثير باش تكون حاضر على النت. كاينين حلول ذكية ومناسبة لكل ميزانية...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال الحلول الرقمية وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="b-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="b-img" style="background: linear-gradient(135deg, #fd9644, #e55039)">
+            <i class="fas fa-hashtag"></i>
+            <span class="b-cat" data-i18n="cat-social">السوشيال ميديا</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">1 أبريل 2025</span>
+            <h3 data-i18n="b4-title">السوشيال ميديا: كيفاش تخدم معاها باش تكبر مشروعك؟</h3>
+            <p data-i18n="b4-excerpt">إنستغرام، فيسبوك، تيك توك — فين تكون جمهورك، تكون أنت. لكن المحتوى العشوائي ما كيجيبش نتائج. البروفيشيونال هو لي كيفرق...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال السوشيال ميديا وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="b-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="b-img" style="background: linear-gradient(135deg, #a29bfe, #6c5ce7)">
+            <i class="fas fa-mobile-alt"></i>
+            <span class="b-cat" data-i18n="cat-app">التطبيقات</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">25 مارس 2025</span>
+            <h3 data-i18n="b5-title">تطبيق خاص بمشروعك: رفاهية ولا ضرورة في 2025؟</h3>
+            <p data-i18n="b5-excerpt">بزاف ناس تعتقد بلي التطبيق غالي ومش ضروري. لكن في عالم كلشي كيخدم بالهاتف، تطبيق بسيط كيفرق بزاف فتجربة الكليان...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال التطبيقات وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="b-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="b-img" style="background: linear-gradient(135deg, #0a3d62, #38ada9)">
+            <i class="fas fa-compass"></i>
+            <span class="b-cat" data-i18n="cat-strategy">الاستراتيجية</span>
+          </div>
+          <div class="b-body">
+            <span class="b-date">18 مارس 2025</span>
+            <h3 data-i18n="b6-title">كيفاش تختار الخدمة الرقمية المناسبة لمشروعك؟</h3>
+            <p data-i18n="b6-excerpt">موقع؟ فيديو؟ تطبيق؟ سوشيال ميديا؟ مش كل مشروع يحتاج كلشي في نفس الوقت. في هذا المقال نشرح كيفاش تبدأ بالأولويات الصح...</p>
+            <a href="https://wa.me/212669664425?text=قريت مقال اختيار الخدمة الرقمية وبغيت نعرف أكثر" target="_blank" class="b-link">
+              <span data-i18n="read-more">اقرأ أكثر</span> <i class="fas fa-arrow-left b-arrow"></i>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAYMENT ═══════════════════════════ -->
+  <section id="payment" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-i18n="pay-tag">الخلاص</span>
+        <h2 class="sec-title" data-i18n="pay-title">طرق الدفع المتاحة</h2>
+        <p class="sec-sub" data-i18n="pay-sub">اختار الطريقة لي أسهل ليك</p>
+      </div>
+      <div class="pay-grid">
+        <div class="pay-card" data-aos="zoom-in">
+          <div class="pay-logo-wrap"><img src="images/cih_logo.webp" alt="CIH Bank" class="pay-logo"></div>
+          <span class="pay-name">CIH Bank</span>
+          <small class="pay-type" data-i18n="pay-bank">تحويل بنكي</small>
+        </div>
+        <div class="pay-card" data-aos="zoom-in" data-aos-delay="60">
+          <div class="pay-logo-wrap"><img src="images/cashplus_logo.webp" alt="Cash Plus" class="pay-logo"></div>
+          <span class="pay-name">Cash Plus</span>
+          <small class="pay-type" data-i18n="pay-cash">نقداً</small>
+        </div>
+        <div class="pay-card" data-aos="zoom-in" data-aos-delay="120">
+          <div class="pay-logo-wrap"><img src="images/western-union_logo.png" alt="Western Union" class="pay-logo"></div>
+          <span class="pay-name">Western Union</span>
+          <small class="pay-type" data-i18n="pay-intl">تحويل دولي</small>
+        </div>
+        <div class="pay-card" data-aos="zoom-in" data-aos-delay="180">
+          <div class="pay-logo-wrap"><img src="images/PayPal_loga.png" alt="PayPal" class="pay-logo"></div>
+          <span class="pay-name">PayPal</span>
+          <small class="pay-type" data-i18n="pay-online">دفع إليكتروني</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SUPPORT ═══════════════════════════ -->
+  <section id="support" class="section section-dark">
+    <div class="container">
+      <div class="support-wrap" data-aos="fade-up">
+        <div class="sec-head">
+          <span class="sec-tag tag-gold" data-i18n="support-tag">ادعم المشروع</span>
+          <h2 class="sec-title" data-i18n="support-title">معانا تكبر، ومعانا تخدم الخير</h2>
+        </div>
+        <div class="support-cols">
+          <div class="support-col">
+            <div class="support-col-icon"><i class="fas fa-chart-line"></i></div>
+            <h3 data-i18n="invest-title">استثمر معانا</h3>
+            <p data-i18n="invest-desc">كتؤمن بالمشروع ديالنا وبغيتي تكون جزء منو؟ كاين إمكانية تدعم نمو المشروع وتستافد من جزء من الأرباح. نكبرو سوا ونوصلو خدماتنا لأكثر ناس.</p>
+          </div>
+          <div class="support-col support-col-hi">
+            <div class="support-col-icon charity-icon"><i class="fas fa-heart"></i></div>
+            <h3 data-i18n="charity-title">جزء من الأرباح للخير</h3>
+            <p data-i18n="charity-desc">نعتقدو بلي النجاح الحقيقي هو لي يخدم الناس. لهذا، جزء من أرباحنا غادي يمشي لأعمال خيرية إنسانية وبيئية. إيلا دعمتينا، كتساعد مع هذا.</p>
+          </div>
+        </div>
+        <a href="https://wa.me/212669664425?text=السلام عليكم، مهتم بدعم مشروعكم" target="_blank" class="btn btn-gold btn-lg">
+          <i class="fab fa-whatsapp"></i>
+          <span data-i18n="support-cta">تواصل معانا للمزيد من المعلومات</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag" data-i18n="contact-tag">تواصل معانا</span>
+        <h2 class="sec-title" data-i18n="contact-title">جاهزين نسمعوك</h2>
+        <p class="sec-sub" data-i18n="contact-sub">اكتب رسالتك وغادي يوصل لنا البريد مباشرة — أو كلمنا على واتساب</p>
+      </div>
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div class="contact-form-wrap" data-aos="fade-right">
+          <form id="contact-form" action="https://formspree.io/f/FORM_ID_HERE" method="POST">
+            <input type="hidden" name="_replyto" value="rabouanass60@gmail.com">
+            <input type="hidden" name="_subject" data-i18n-val="form-subject">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label data-i18n="form-name">الاسم الكامل</label>
+                <input type="text" name="name" required data-i18n-ph="form-name-ph" placeholder="اسمك الكامل">
+              </div>
+              <div class="form-group">
+                <label data-i18n="form-phone">الهاتف / واتساب</label>
+                <input type="tel" name="phone" data-i18n-ph="form-phone-ph" placeholder="0XXXXXXXXX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label data-i18n="form-service">الخدمة المطلوبة</label>
+              <select name="service">
+                <option data-i18n="s1-title">موقع إليكتروني احترافي</option>
+                <option data-i18n="s2-title">فيديو إشهاري احترافي</option>
+                <option data-i18n="s5-title">تصميم وتصوير للسوشيال ميديا</option>
+                <option data-i18n="s3-title">تطبيق بسيط</option>
+                <option data-i18n="s4-title">استشارة رقمية</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label data-i18n="form-message">رسالتك</label>
+              <textarea name="message" rows="5" required data-i18n-ph="form-msg-ph" placeholder="صف مشروعك أو سؤالك..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+              <i class="fas fa-paper-plane"></i>
+              <span data-i18n="form-send">أرسل الرسالة</span>
+            </button>
+
+            <div class="form-feedback" id="form-feedback"></div>
+          </form>
+        </div>
+
+        <!-- Side info -->
+        <div class="contact-side" data-aos="fade-left">
+          <div class="contact-side-inner">
+            <h3 data-i18n="contact-or">أو تواصل مباشرة</h3>
+            <a href="https://wa.me/212669664425" target="_blank" class="btn btn-wa btn-lg pulse-btn contact-wa-btn">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <span data-i18n="contact-cta">ابدأ محادثة على واتساب</span>
+                <small>0669 664 425</small>
+              </div>
+            </a>
+            <p class="contact-note" data-i18n="contact-note">⚡ متوسط وقت الرد: أقل من ساعة</p>
+
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <span class="ci-label" data-i18n="contact-email-lbl">البريد الإليكتروني</span>
+                  <span class="ci-val">rabouanass60@gmail.com</span>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <span class="ci-label" data-i18n="contact-location-lbl">الموقع</span>
+                  <span class="ci-val" data-i18n="f-location">المغرب 🇲🇦</span>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="ci-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                  <span class="ci-label" data-i18n="contact-hours-lbl">ساعات الرد</span>
+                  <span class="ci-val" data-i18n="contact-hours">9 صباحاً — 10 مساءً</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer id="footer">
+    <div class="container footer-grid">
+      <div class="f-brand">
+        <img src="images/logo.svg" alt="nexoraweb" class="footer-logo-img" width="150" height="36">
+        <p data-i18n="footer-tag">خدمات رقمية — جودة عالية بتمن مناسب</p>
+        <a href="https://wa.me/212669664425" target="_blank" class="f-wa-link">
+          <i class="fab fa-whatsapp"></i> 0669 664 425
+        </a>
+      </div>
+      <div class="f-links">
+        <h4 data-i18n="f-nav">التنقل</h4>
+        <a href="#services" data-i18n="nav-services">الخدمات</a>
+        <a href="#about" data-i18n="nav-about">علينا</a>
+        <a href="#blog" data-i18n="nav-blog">البلوك</a>
+        <a href="#payment" data-i18n="nav-payment">طرق الخلاص</a>
+        <a href="#support" data-i18n="f-support">ادعم المشروع</a>
+      </div>
+      <div class="f-links">
+        <h4 data-i18n="f-services">الخدمات</h4>
+        <a href="https://wa.me/212669664425" target="_blank" data-i18n="s1-title">موقع إليكتروني</a>
+        <a href="https://wa.me/212669664425" target="_blank" data-i18n="s2-title">فيديو إشهاري</a>
+        <a href="https://wa.me/212669664425" target="_blank" data-i18n="s3-title">تطبيق بسيط</a>
+        <a href="https://wa.me/212669664425" target="_blank" data-i18n="s5-title">سوشيال ميديا</a>
+        <a href="https://wa.me/212669664425" target="_blank" data-i18n="s4-title">استشارة رقمية</a>
+      </div>
+      <div class="f-info">
+        <h4 data-i18n="f-contact">تواصل</h4>
+        <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="f-location">المغرب 🇲🇦</span></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/212669664425" target="_blank">0669 664 425</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-i18n="f-copy">© 2025 nexoraweb — جميع الحقوق محفوظة</p>
+        <p data-i18n="f-charity">💚 جزء من الأرباح يذهب لأعمال خيرية</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/212669664425" target="_blank" class="wa-float" id="wa-float">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip" data-i18n="wa-tip">تواصل معانا دابا!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="back-top" aria-label="back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

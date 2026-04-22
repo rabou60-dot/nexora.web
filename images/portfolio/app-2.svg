@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="a2bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1b4332"/><stop offset="100%" stop-color="#2d6a4f"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f0f4f8"/>
+  <!-- Phone body -->
+  <rect x="118" y="8" width="164" height="234" rx="20" fill="#1a1a2e" stroke="#2d2d2d" stroke-width="2"/>
+  <rect x="126" y="24" width="148" height="206" rx="8" fill="url(#a2bg)"/>
+  <rect x="172" y="24" width="56" height="11" rx="5" fill="#1a1a2e"/>
+  <text x="134" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">9:41</text>
+  <text x="248" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.5)" text-anchor="end">▐▐ 🔋</text>
+  <!-- Header -->
+  <text x="200" y="50" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">💊 صيدلية النور</text>
+  <!-- Stock alerts -->
+  <rect x="130" y="56" width="140" height="18" rx="6" fill="rgba(255,80,80,.25)"/>
+  <text x="200" y="68" font-family="Arial" font-size="6" fill="#ff6b6b" text-anchor="middle">⚠️ 3 منتجات على وشك النفاد</text>
+  <!-- Stats -->
+  <rect x="130" y="79" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="152" y="89" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">أصناف</text>
+  <text x="152" y="100" font-family="Arial" font-size="10" font-weight="bold" fill="#95f3c8" text-anchor="middle">342</text>
+  <rect x="178" y="79" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="200" y="89" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">مبيعات اليوم</text>
+  <text x="200" y="100" font-family="Arial" font-size="10" font-weight="bold" fill="#f0932b" text-anchor="middle">87</text>
+  <rect x="226" y="79" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="248" y="89" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">وصفات</text>
+  <text x="248" y="100" font-family="Arial" font-size="10" font-weight="bold" fill="#74b9ff" text-anchor="middle">14</text>
+  <!-- Search -->
+  <rect x="130" y="110" width="140" height="14" rx="7" fill="rgba(255,255,255,.15)"/>
+  <text x="140" y="120" font-family="Arial" font-size="6" fill="rgba(255,255,255,.5)">🔍 ابحث عن دواء...</text>
+  <!-- Stock list -->
+  <text x="133" y="135" font-family="Arial" font-size="6" fill="rgba(255,255,255,.6)">المخزون</text>
+  <rect x="130" y="139" width="140" height="22" rx="5" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="153" font-family="Arial" font-size="6" fill="#fff">Doliprane 1000mg</text>
+  <rect x="220" y="142" width="8" height="8" rx="2" fill="#55efc4"/>
+  <text x="240" y="153" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="end">245 وحدة</text>
+  <rect x="130" y="164" width="140" height="22" rx="5" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="178" font-family="Arial" font-size="6" fill="#fff">Amoxicilline 500mg</text>
+  <rect x="220" y="167" width="8" height="8" rx="2" fill="#f0932b"/>
+  <text x="240" y="178" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="end">12 وحدة</text>
+  <rect x="130" y="189" width="140" height="22" rx="5" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="203" font-family="Arial" font-size="6" fill="#fff">Voltarene 75mg</text>
+  <rect x="220" y="192" width="8" height="8" rx="2" fill="#e55039"/>
+  <text x="240" y="203" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="end">4 وحدة ⚠️</text>
+  <!-- Add button -->
+  <rect x="155" y="217" width="90" height="11" rx="5" fill="rgba(149,243,200,.25)"/>
+  <text x="200" y="225" font-family="Arial" font-size="6" fill="#95f3c8" text-anchor="middle">+ إضافة مخزون</text>
+  <!-- Buttons -->
+  <rect x="282" y="78" width="3" height="32" rx="2" fill="#444"/>
+  <rect x="115" y="68" width="3" height="22" rx="2" fill="#444"/>
+  <rect x="115" y="95" width="3" height="22" rx="2" fill="#444"/>
+  <text x="55" y="118" font-family="Arial" font-size="8" fill="#1b4332" text-anchor="middle" font-weight="bold">تطبيق</text>
+  <text x="55" y="130" font-family="Arial" font-size="7" fill="#2d6a4f" text-anchor="middle">صيدلية</text>
+  <text x="355" y="118" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Gestion</text>
+  <text x="355" y="130" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Pharmacie</text>
+</svg>

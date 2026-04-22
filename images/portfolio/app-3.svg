@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="a3bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2c1654"/><stop offset="100%" stop-color="#5e35b1"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f0f4f8"/>
+  <!-- Phone body -->
+  <rect x="118" y="8" width="164" height="234" rx="20" fill="#1a1a2e" stroke="#2d2d2d" stroke-width="2"/>
+  <rect x="126" y="24" width="148" height="206" rx="8" fill="url(#a3bg)"/>
+  <rect x="172" y="24" width="56" height="11" rx="5" fill="#1a1a2e"/>
+  <text x="134" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">9:41</text>
+  <text x="248" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.5)" text-anchor="end">▐▐ 🔋</text>
+  <!-- Header -->
+  <text x="200" y="50" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">👓 مركز البصريات</text>
+  <!-- Stats -->
+  <rect x="130" y="56" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="152" y="66" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">مواعيد اليوم</text>
+  <text x="152" y="77" font-family="Arial" font-size="11" font-weight="bold" fill="#ce93d8" text-anchor="middle">6</text>
+  <rect x="178" y="56" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="200" y="66" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">طلبات جاهزة</text>
+  <text x="200" y="77" font-family="Arial" font-size="11" font-weight="bold" fill="#80cbc4" text-anchor="middle">4</text>
+  <rect x="226" y="56" width="44" height="26" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="248" y="66" font-family="Arial" font-size="5" fill="rgba(255,255,255,.7)" text-anchor="middle">إطارات</text>
+  <text x="248" y="77" font-family="Arial" font-size="11" font-weight="bold" fill="#f0932b" text-anchor="middle">128</text>
+  <!-- Appointments -->
+  <text x="133" y="95" font-family="Arial" font-size="6" fill="rgba(255,255,255,.6)">مواعيد اليوم</text>
+  <rect x="130" y="99" width="140" height="24" rx="5" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="109" font-family="Arial" font-size="7">👤</text>
+  <text x="150" y="109" font-family="Arial" font-size="6" font-weight="bold" fill="#fff">كريم بنموسى</text>
+  <text x="150" y="118" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">فحص النظر — 10:00 ص</text>
+  <rect x="234" y="103" width="30" height="10" rx="5" fill="rgba(206,147,216,.3)"/>
+  <text x="249" y="110" font-family="Arial" font-size="5" fill="#ce93d8" text-anchor="middle">قادم</text>
+
+  <rect x="130" y="127" width="140" height="24" rx="5" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="137" font-family="Arial" font-size="7">👤</text>
+  <text x="150" y="137" font-family="Arial" font-size="6" font-weight="bold" fill="#fff">نادية العمراني</text>
+  <text x="150" y="146" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">استلام نظارة — 11:30 ص</text>
+  <rect x="234" y="131" width="30" height="10" rx="5" fill="rgba(128,203,196,.3)"/>
+  <text x="249" y="138" font-family="Arial" font-size="5" fill="#80cbc4" text-anchor="middle">جاهز</text>
+
+  <!-- Orders ready -->
+  <text x="133" y="163" font-family="Arial" font-size="6" fill="rgba(255,255,255,.6)">طلبات جاهزة للاستلام</text>
+  <rect x="130" y="167" width="140" height="22" rx="5" fill="rgba(128,203,196,.15)"/>
+  <text x="138" y="179" font-family="Arial" font-size="6" fill="#fff">نظارة شمسية — Ray Ban RB3025</text>
+  <text x="240" y="179" font-family="Arial" font-size="5" fill="#80cbc4" text-anchor="end">450 DH</text>
+
+  <rect x="130" y="192" width="140" height="22" rx="5" fill="rgba(128,203,196,.15)"/>
+  <text x="138" y="204" font-family="Arial" font-size="6" fill="#fff">عدسات لاصقة — Acuvue 30p</text>
+  <text x="240" y="204" font-family="Arial" font-size="5" fill="#80cbc4" text-anchor="end">210 DH</text>
+
+  <!-- Add button -->
+  <rect x="155" y="218" width="90" height="11" rx="5" fill="rgba(206,147,216,.25)"/>
+  <text x="200" y="226" font-family="Arial" font-size="6" fill="#ce93d8" text-anchor="middle">+ موعد جديد</text>
+  <!-- Buttons -->
+  <rect x="282" y="78" width="3" height="32" rx="2" fill="#444"/>
+  <rect x="115" y="68" width="3" height="22" rx="2" fill="#444"/>
+  <rect x="115" y="95" width="3" height="22" rx="2" fill="#444"/>
+  <text x="55" y="118" font-family="Arial" font-size="8" fill="#2c1654" text-anchor="middle" font-weight="bold">تطبيق</text>
+  <text x="55" y="130" font-family="Arial" font-size="7" fill="#5e35b1" text-anchor="middle">أوبتيسيان</text>
+  <text x="355" y="118" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Gestion</text>
+  <text x="355" y="130" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Opticien</text>
+</svg>

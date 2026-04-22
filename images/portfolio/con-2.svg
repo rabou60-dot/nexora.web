@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="c2bar1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#38ada9"/><stop offset="100%" stop-color="#0a3d62"/></linearGradient>
+    <linearGradient id="c2bar2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f0932b"/><stop offset="100%" stop-color="#e55039"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f8f9fa"/>
+  <!-- Header -->
+  <rect width="400" height="36" rx="10" fill="#0a3d62"/>
+  <rect y="26" width="400" height="10" fill="#0a3d62"/>
+  <text x="16" y="22" font-family="Arial" font-size="9" font-weight="bold" fill="#fff">لوحة تحليلات SEO</text>
+  <rect x="310" y="10" width="75" height="16" rx="8" fill="rgba(255,255,255,.15)"/>
+  <text x="348" y="21" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle">أبريل 2025</text>
+  <!-- Metric cards row -->
+  <rect x="12" y="44" width="84" height="42" rx="6" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="54" y="57" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">زوار الموقع</text>
+  <text x="54" y="74" font-family="Arial" font-size="13" font-weight="bold" fill="#0a3d62" text-anchor="middle">4,820</text>
+  <rect x="104" y="44" width="84" height="42" rx="6" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="146" y="57" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">ترتيب Google</text>
+  <text x="146" y="74" font-family="Arial" font-size="13" font-weight="bold" fill="#38ada9" text-anchor="middle">#3</text>
+  <rect x="196" y="44" width="84" height="42" rx="6" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="238" y="57" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">كلمات مفتاحية</text>
+  <text x="238" y="74" font-family="Arial" font-size="13" font-weight="bold" fill="#f0932b" text-anchor="middle">127</text>
+  <rect x="288" y="44" width="100" height="42" rx="6" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="338" y="57" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">نسبة التحويل</text>
+  <text x="338" y="74" font-family="Arial" font-size="13" font-weight="bold" fill="#e55039" text-anchor="middle">3.6%</text>
+  <!-- Bar chart -->
+  <text x="16" y="102" font-family="Arial" font-size="7" font-weight="bold" fill="#333">نمو حركة الزوار (آخر 6 أشهر)</text>
+  <!-- Bars -->
+  <rect x="30" y="163" width="28" height="35" rx="3" fill="url(#c2bar1)" opacity=".7"/>
+  <text x="44" y="178" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">1.2K</text>
+  <text x="44" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">نوف</text>
+  <rect x="80" y="150" width="28" height="48" rx="3" fill="url(#c2bar1)" opacity=".8"/>
+  <text x="94" y="168" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">1.8K</text>
+  <text x="94" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">ديس</text>
+  <rect x="130" y="138" width="28" height="60" rx="3" fill="url(#c2bar1)" opacity=".85"/>
+  <text x="144" y="155" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">2.4K</text>
+  <text x="144" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">يناير</text>
+  <rect x="180" y="128" width="28" height="70" rx="3" fill="url(#c2bar1)"/>
+  <text x="194" y="145" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">3.1K</text>
+  <text x="194" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">فبراير</text>
+  <rect x="230" y="118" width="28" height="80" rx="3" fill="url(#c2bar2)"/>
+  <text x="244" y="135" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">3.8K</text>
+  <text x="244" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">مارس</text>
+  <rect x="280" y="107" width="28" height="91" rx="3" fill="url(#c2bar2)"/>
+  <text x="294" y="124" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">4.8K</text>
+  <text x="294" y="208" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">أبريل</text>
+  <!-- Trend arrow -->
+  <text x="340" y="160" font-family="Arial" font-size="22" fill="#38ada9" text-anchor="middle">↗</text>
+  <text x="340" y="178" font-family="Arial" font-size="8" font-weight="bold" fill="#38ada9" text-anchor="middle">+300%</text>
+  <text x="340" y="190" font-family="Arial" font-size="6" fill="#888" text-anchor="middle">نمو خلال 6 أشهر</text>
+  <!-- Base line -->
+  <line x1="16" y1="198" x2="384" y2="198" stroke="#e0e0e0" stroke-width="1"/>
+  <!-- Footer -->
+  <text x="200" y="224" font-family="Arial" font-size="7" fill="#aaa" text-anchor="middle">nexoraweb.space — تقرير تهيئة محركات البحث</text>
+  <rect x="16" y="228" width="100" height="5" rx="2" fill="#38ada9" opacity=".3"/>
+  <rect x="16" y="228" width="62" height="5" rx="2" fill="#38ada9"/>
+</svg>

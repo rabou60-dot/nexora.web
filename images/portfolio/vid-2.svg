@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <!-- Instagram-like grid mockup -->
+  <rect width="400" height="250" rx="10" fill="#fafafa"/>
+  <!-- Top bar (Instagram style) -->
+  <rect width="400" height="44" rx="10" fill="#fff" stroke="#dbdbdb" stroke-width="1"/>
+  <rect y="34" width="400" height="10" fill="#fff"/>
+  <text x="150" y="27" font-family="Arial" font-size="12" font-weight="bold" fill="#262626">fashion.ma</text>
+  <!-- Story circles -->
+  <circle cx="28" cy="72" r="20" fill="none" stroke="url(#sg)" stroke-width="2.5"/>
+  <circle cx="28" cy="72" r="16" fill="#f5f5f5"/>
+  <text x="28" y="77" font-family="Arial" font-size="11" text-anchor="middle">👗</text>
+  <circle cx="80" cy="72" r="20" fill="none" stroke="#dbdbdb" stroke-width="2"/>
+  <circle cx="80" cy="72" r="16" fill="#f5f5f5"/>
+  <text x="80" y="77" font-family="Arial" font-size="11" text-anchor="middle">👠</text>
+  <circle cx="132" cy="72" r="20" fill="none" stroke="#dbdbdb" stroke-width="2"/>
+  <circle cx="132" cy="72" r="16" fill="#f5f5f5"/>
+  <text x="132" y="77" font-family="Arial" font-size="11" text-anchor="middle">👜</text>
+  <defs><linearGradient id="sg" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="50%" stop-color="#e6683c"/><stop offset="75%" stop-color="#dc2743"/><stop offset="100%" stop-color="#cc2366"/></linearGradient></defs>
+  <!-- Post 1 -->
+  <rect x="2" y="100" width="129" height="129" fill="#0a3d62"/>
+  <circle cx="66" cy="150" r="25" fill="rgba(255,255,255,.1)"/>
+  <text x="66" y="157" font-family="Arial" font-size="20" text-anchor="middle" fill="rgba(255,255,255,.7)">👗</text>
+  <rect x="2" y="198" width="129" height="31" fill="rgba(0,0,0,.4)"/>
+  <text x="10" y="215" font-family="Arial" font-size="8" fill="#fff">تشكيلة الصيف 2025</text>
+  <text x="10" y="225" font-family="Arial" font-size="7" fill="rgba(255,255,255,.7)">❤️ 234 &nbsp; 💬 18</text>
+  <!-- Post 2 -->
+  <rect x="135" y="100" width="129" height="129" fill="#e84393"/>
+  <circle cx="200" cy="150" r="25" fill="rgba(255,255,255,.1)"/>
+  <text x="200" y="157" font-family="Arial" font-size="20" text-anchor="middle" fill="rgba(255,255,255,.7)">👠</text>
+  <rect x="135" y="198" width="129" height="31" fill="rgba(0,0,0,.4)"/>
+  <text x="143" y="215" font-family="Arial" font-size="8" fill="#fff">أحذية العروس</text>
+  <text x="143" y="225" font-family="Arial" font-size="7" fill="rgba(255,255,255,.7)">❤️ 512 &nbsp; 💬 43</text>
+  <!-- Post 3 -->
+  <rect x="268" y="100" width="130" height="129" fill="#6c5ce7"/>
+  <circle cx="333" cy="150" r="25" fill="rgba(255,255,255,.1)"/>
+  <text x="333" y="157" font-family="Arial" font-size="20" text-anchor="middle" fill="rgba(255,255,255,.7)">👜</text>
+  <rect x="268" y="198" width="130" height="31" fill="rgba(0,0,0,.4)"/>
+  <text x="276" y="215" font-family="Arial" font-size="8" fill="#fff">حقائب جلد طبيعي</text>
+  <text x="276" y="225" font-family="Arial" font-size="7" fill="rgba(255,255,255,.7)">❤️ 387 &nbsp; 💬 29</text>
+  <!-- Nav bar bottom -->
+  <rect x="0" y="232" width="400" height="18" fill="#fff" stroke="#dbdbdb" stroke-width="1"/>
+  <text x="50" y="245" font-family="Arial" font-size="11" text-anchor="middle">🏠</text>
+  <text x="130" y="245" font-family="Arial" font-size="11" text-anchor="middle">🔍</text>
+  <text x="200" y="245" font-family="Arial" font-size="11" text-anchor="middle">➕</text>
+  <text x="270" y="245" font-family="Arial" font-size="11" text-anchor="middle">❤️</text>
+  <text x="350" y="245" font-family="Arial" font-size="11" text-anchor="middle">👤</text>
+</svg>

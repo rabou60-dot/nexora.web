@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 52" width="224" height="52" role="img" aria-label="nexoraweb logo">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a3d62"/>
+      <stop offset="100%" stop-color="#38ada9"/>
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38ada9"/>
+      <stop offset="100%" stop-color="#55efc4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon: rounded square -->
+  <rect x="0" y="0" width="52" height="52" rx="13" fill="url(#grad)"/>
+
+  <!-- Letter N -->
+  <path d="M11,40 L11,12 L19,12 L33,32 L33,12 L41,12 L41,40 L33,40 L19,20 L19,40 Z"
+        fill="white"/>
+
+  <!-- Accent dot top-right -->
+  <circle cx="41" cy="11" r="4" fill="url(#grad2)" opacity="0.95"/>
+
+  <!-- nexora (bold, dark) -->
+  <text x="62" y="37"
+        font-family="Poppins, Cairo, 'Segoe UI', Arial, sans-serif"
+        font-size="25"
+        font-weight="800"
+        fill="#0a3d62"
+        letter-spacing="-0.4">nexora</text>
+
+  <!-- web (light, teal) -->
+  <text x="166" y="37"
+        font-family="Poppins, Cairo, 'Segoe UI', Arial, sans-serif"
+        font-size="25"
+        font-weight="300"
+        fill="#38ada9"
+        letter-spacing="0.5">web</text>
+</svg>

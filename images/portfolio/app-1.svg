@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="a1bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0a3d62"/><stop offset="100%" stop-color="#1e3799"/></linearGradient>
+    <linearGradient id="a1card" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1e3799"/><stop offset="100%" stop-color="#0c2461"/></linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="250" rx="10" fill="#f0f4f8"/>
+  <!-- Phone body -->
+  <rect x="118" y="8" width="164" height="234" rx="20" fill="#1a1a2e" stroke="#2d2d2d" stroke-width="2"/>
+  <!-- Screen -->
+  <rect x="126" y="24" width="148" height="206" rx="8" fill="url(#a1bg)"/>
+  <!-- Notch -->
+  <rect x="172" y="24" width="56" height="11" rx="5" fill="#1a1a2e"/>
+  <!-- Status -->
+  <text x="134" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">9:41</text>
+  <text x="248" y="36" font-family="Arial" font-size="5" fill="rgba(255,255,255,.5)" text-anchor="end">▐▐ 🔋</text>
+  <!-- Header -->
+  <text x="200" y="50" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">🚗 وكالة كراء السيارات</text>
+  <!-- Stats row -->
+  <rect x="130" y="57" width="42" height="28" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="151" y="67" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="middle">متاحة</text>
+  <text x="151" y="79" font-family="Arial" font-size="11" font-weight="bold" fill="#55efc4" text-anchor="middle">8</text>
+  <rect x="179" y="57" width="42" height="28" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="200" y="67" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="middle">مكراة</text>
+  <text x="200" y="79" font-family="Arial" font-size="11" font-weight="bold" fill="#f0932b" text-anchor="middle">5</text>
+  <rect x="228" y="57" width="42" height="28" rx="5" fill="rgba(255,255,255,.12)"/>
+  <text x="249" y="67" font-family="Arial" font-size="6" fill="rgba(255,255,255,.7)" text-anchor="middle">صيانة</text>
+  <text x="249" y="79" font-family="Arial" font-size="11" font-weight="bold" fill="#e55039" text-anchor="middle">2</text>
+  <!-- Section title -->
+  <text x="200" y="97" font-family="Arial" font-size="6" fill="rgba(255,255,255,.6)" text-anchor="middle">الحجوزات النشطة</text>
+  <!-- Reservation cards -->
+  <rect x="130" y="102" width="140" height="30" rx="6" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="113" font-family="Arial" font-size="8">🚙</text>
+  <text x="152" y="112" font-family="Arial" font-size="6" font-weight="bold" fill="#fff">Dacia Logan — A-2341</text>
+  <text x="152" y="123" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">أحمد بنعلي · 15–20 أبريل</text>
+  <rect x="244" y="107" width="22" height="10" rx="5" fill="#55efc4"/>
+  <text x="255" y="114" font-family="Arial" font-size="5" fill="#0a3d62" text-anchor="middle">نشط</text>
+
+  <rect x="130" y="137" width="140" height="30" rx="6" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="148" font-family="Arial" font-size="8">🚕</text>
+  <text x="152" y="147" font-family="Arial" font-size="6" font-weight="bold" fill="#fff">Renault Symbol — B-1120</text>
+  <text x="152" y="158" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">سارة الحسيني · 18–22 أبريل</text>
+  <rect x="244" y="142" width="22" height="10" rx="5" fill="#f0932b"/>
+  <text x="255" y="149" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">قادم</text>
+
+  <rect x="130" y="172" width="140" height="30" rx="6" fill="rgba(255,255,255,.1)"/>
+  <text x="138" y="183" font-family="Arial" font-size="8">🚗</text>
+  <text x="152" y="182" font-family="Arial" font-size="6" font-weight="bold" fill="#fff">Hyundai i10 — C-0987</text>
+  <text x="152" y="193" font-family="Arial" font-size="5" fill="rgba(255,255,255,.6)">يوسف الزياني · 20–25 أبريل</text>
+  <rect x="244" y="177" width="22" height="10" rx="5" fill="#f0932b"/>
+  <text x="255" y="184" font-family="Arial" font-size="5" fill="#fff" text-anchor="middle">قادم</text>
+
+  <!-- Add button -->
+  <rect x="155" y="208" width="90" height="16" rx="8" fill="rgba(255,255,255,.2)"/>
+  <text x="200" y="219" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle">+ حجز جديد</text>
+  <!-- Phone buttons -->
+  <rect x="282" y="78" width="3" height="32" rx="2" fill="#444"/>
+  <rect x="115" y="68" width="3" height="22" rx="2" fill="#444"/>
+  <rect x="115" y="95" width="3" height="22" rx="2" fill="#444"/>
+  <!-- Side label -->
+  <text x="55" y="118" font-family="Arial" font-size="8" fill="#0a3d62" text-anchor="middle" font-weight="bold">تطبيق</text>
+  <text x="55" y="130" font-family="Arial" font-size="7" fill="#38ada9" text-anchor="middle">وكالة كراء</text>
+  <text x="355" y="118" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Gestion</text>
+  <text x="355" y="130" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Location</text>
+</svg>

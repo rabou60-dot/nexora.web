@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="c3h" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84393"/><stop offset="100%" stop-color="#6c5ce7"/></linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="10" fill="#f8f9fa"/>
+  <!-- Header -->
+  <rect width="400" height="36" rx="10" fill="url(#c3h)"/>
+  <rect y="26" width="400" height="10" fill="url(#c3h)"/>
+  <text x="16" y="22" font-family="Arial" font-size="9" font-weight="bold" fill="#fff">تقرير أداء السوشيال ميديا</text>
+  <rect x="310" y="10" width="75" height="16" rx="8" fill="rgba(255,255,255,.2)"/>
+  <text x="348" y="21" font-family="Arial" font-size="6" fill="#fff" text-anchor="middle">مارس — أبريل</text>
+  <!-- Platform cards -->
+  <!-- Instagram -->
+  <rect x="12" y="44" width="115" height="80" rx="8" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <rect x="12" y="44" width="115" height="20" rx="8" fill="#e84393"/>
+  <rect x="12" y="56" width="115" height="8" fill="#e84393"/>
+  <text x="28" y="57" font-family="Arial" font-size="7" font-weight="bold" fill="#fff">📸 Instagram</text>
+  <text x="28" y="72" font-family="Arial" font-size="6" fill="#555">متابعون</text>
+  <text x="115" y="72" font-family="Arial" font-size="8" font-weight="bold" fill="#e84393" text-anchor="end">2,340</text>
+  <text x="28" y="84" font-family="Arial" font-size="6" fill="#555">معدل التفاعل</text>
+  <text x="115" y="84" font-family="Arial" font-size="8" font-weight="bold" fill="#e84393" text-anchor="end">4.2%</text>
+  <text x="28" y="96" font-family="Arial" font-size="6" fill="#555">وصول أسبوعي</text>
+  <text x="115" y="96" font-family="Arial" font-size="8" font-weight="bold" fill="#e84393" text-anchor="end">8.1K</text>
+  <rect x="28" y="104" width="86" height="14" rx="7" fill="#fce4ec"/>
+  <text x="71" y="113" font-family="Arial" font-size="5" fill="#e84393" text-anchor="middle">▲ نمو +18% هذا الشهر</text>
+  <!-- Facebook -->
+  <rect x="143" y="44" width="115" height="80" rx="8" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <rect x="143" y="44" width="115" height="20" rx="8" fill="#1877f2"/>
+  <rect x="143" y="56" width="115" height="8" fill="#1877f2"/>
+  <text x="159" y="57" font-family="Arial" font-size="7" font-weight="bold" fill="#fff">👍 Facebook</text>
+  <text x="159" y="72" font-family="Arial" font-size="6" fill="#555">معجبون</text>
+  <text x="246" y="72" font-family="Arial" font-size="8" font-weight="bold" fill="#1877f2" text-anchor="end">5,890</text>
+  <text x="159" y="84" font-family="Arial" font-size="6" fill="#555">مشاركات</text>
+  <text x="246" y="84" font-family="Arial" font-size="8" font-weight="bold" fill="#1877f2" text-anchor="end">142</text>
+  <text x="159" y="96" font-family="Arial" font-size="6" fill="#555">مشاهدات الفيديو</text>
+  <text x="246" y="96" font-family="Arial" font-size="8" font-weight="bold" fill="#1877f2" text-anchor="end">22K</text>
+  <rect x="159" y="104" width="86" height="14" rx="7" fill="#e3f2fd"/>
+  <text x="202" y="113" font-family="Arial" font-size="5" fill="#1877f2" text-anchor="middle">▲ نمو +24% هذا الشهر</text>
+  <!-- TikTok -->
+  <rect x="274" y="44" width="115" height="80" rx="8" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <rect x="274" y="44" width="115" height="20" rx="8" fill="#010101"/>
+  <rect x="274" y="56" width="115" height="8" fill="#010101"/>
+  <text x="290" y="57" font-family="Arial" font-size="7" font-weight="bold" fill="#fff">🎵 TikTok</text>
+  <text x="290" y="72" font-family="Arial" font-size="6" fill="#555">متابعون</text>
+  <text x="377" y="72" font-family="Arial" font-size="8" font-weight="bold" fill="#010101" text-anchor="end">1,120</text>
+  <text x="290" y="84" font-family="Arial" font-size="6" fill="#555">مشاهدات</text>
+  <text x="377" y="84" font-family="Arial" font-size="8" font-weight="bold" fill="#010101" text-anchor="end">54K</text>
+  <text x="290" y="96" font-family="Arial" font-size="6" fill="#555">إعجابات</text>
+  <text x="377" y="96" font-family="Arial" font-size="8" font-weight="bold" fill="#010101" text-anchor="end">3,400</text>
+  <rect x="290" y="104" width="86" height="14" rx="7" fill="#f0f0f0"/>
+  <text x="333" y="113" font-family="Arial" font-size="5" fill="#333" text-anchor="middle">▲ نمو +51% هذا الشهر</text>
+  <!-- Recommendations box -->
+  <rect x="12" y="134" width="376" height="88" rx="8" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="24" y="150" font-family="Arial" font-size="8" font-weight="bold" fill="#333">توصيات تحسين الأداء</text>
+  <rect x="24" y="155" width="160" height="56" rx="6" fill="#fce4ec" opacity=".6"/>
+  <text x="30" y="167" font-family="Arial" font-size="6" font-weight="bold" fill="#e84393">📸 محتوى مرئي</text>
+  <text x="30" y="177" font-family="Arial" font-size="5" fill="#555">• نشر 5 ريلز أسبوعياً</text>
+  <text x="30" y="186" font-family="Arial" font-size="5" fill="#555">• استخدام هاشتاقات مغربية</text>
+  <text x="30" y="195" font-family="Arial" font-size="5" fill="#555">• تفعيل Stories يومياً</text>
+  <rect x="196" y="155" width="180" height="56" rx="6" fill="#e3f2fd" opacity=".6"/>
+  <text x="202" y="167" font-family="Arial" font-size="6" font-weight="bold" fill="#1877f2">📊 استراتيجية إعلانات</text>
+  <text x="202" y="177" font-family="Arial" font-size="5" fill="#555">• ميزانية 500 DH/شهر</text>
+  <text x="202" y="186" font-family="Arial" font-size="5" fill="#555">• استهداف 25–45 سنة</text>
+  <text x="202" y="195" font-family="Arial" font-size="5" fill="#555">• إعادة الاستهداف Retargeting</text>
+  <!-- Footer -->
+  <text x="200" y="236" font-family="Arial" font-size="7" fill="#aaa" text-anchor="middle">nexoraweb.space — استشارة في إدارة السوشيال ميديا</text>
+</svg>
