@@ -25,7 +25,7 @@ const T = {
     'tick-site-p':    'ابتداءً من 299 درهم',
     'tick-video':     'فيديو إعلاني',
     'tick-video-p':   'ابتداءً من 99 درهم',
-    'tick-app':       'تطبيق بسيط',
+    'tick-app':       'تطبيق إدارة',
     'tick-app-p':     'السعر حسب المشروع',
     'tick-assoc':     'الجمعيات',
     'tick-assoc-p':   'موقع من 99 درهم فقط',
@@ -39,9 +39,9 @@ const T = {
     's2-title':  'فيديو إعلاني احترافي',
     's2-desc':   'فيديو قصير وجذاب يُعرّف بمشروعك ويجلب لك عملاء جدد عبر واتساب ووسائل التواصل',
     's2f1': 'سيناريو + مونتاج', 's2f2': 'موسيقى احترافية', 's2f3': 'مناسب لوسائل التواصل', 's2f4': 'تعديلات مجانية',
-    's3-title':  'تطبيق بسيط',
-    's3-desc':   'تطبيق مخصص لمشروعك — لكتالوجك أو خدماتك أو إدارة عملائك. بسيط وسهل الاستخدام',
-    's3f1': 'واجهة مستخدم بسيطة', 's3f2': 'يعمل على أندرويد', 's3f3': 'إدارة المحتوى', 's3f4': 'دعم تقني مجاني لشهر',
+    's3-title':  'تطبيقات مخصصة لكل المشاريع',
+    's3-desc':   'نبنيك تطبيق إدارة مخصص بالضبط لطبيعة عملك — وكالة كراء، مطعم، صيدلية، جيستيون دو ستوك وأكثر. موبايل أو ويندوز',
+    's3f1': '🚗 وكالة كراء | 🍽️ مطعم', 's3f2': '💊 صيدلية / باراصيدلية', 's3f3': '📦 جيستيون دو ستوك', 's3f4': '🖥️ موبايل + سطح المكتب',
     's4-title':  'استشارة رقمية',
     's4-desc':   'لا تعرف من أين تبدأ؟ تواصل معنا — نحلل مشروعك ونضع لك خارطة طريق واضحة. التقييم الأول مجاناً',
     's4f1': 'تحليل مشروعك', 's4f2': 'اقتراحات عملية', 's4f3': 'خارطة طريق رقمية', 's4f4': 'التقييم الأول مجاناً',
@@ -83,7 +83,7 @@ const T = {
     'contact-cta': 'ابدأ محادثة عبر واتساب', 'contact-note': '⚡ متوسط وقت الرد: أقل من ساعة',
     'footer-tag': 'خدمات رقمية — جودة عالية بسعر مناسب',
     'f-nav': 'التنقل', 'f-services': 'الخدمات', 'f-support': 'ادعم المشروع', 'f-contact': 'تواصل',
-    'f-location': 'المغرب 🇲🇦', 'f-copy': '© 2025 nexoraweb — جميع الحقوق محفوظة',
+    'f-location': 'بلفاع شتوكة آيت باها 🇲🇦', 'f-copy': '© 2025 nexoraweb — جميع الحقوق محفوظة',
     'f-charity': '💚 جزء من الأرباح يذهب لأعمال خيرية', 'wa-tip': 'تواصل معنا الآن!',
     // Contact form
     'contact-or': 'أو تواصل مباشرة',
@@ -158,7 +158,7 @@ const T = {
     'tick-site-p':    'À partir de 299 dh',
     'tick-video':     'Vidéo promotionnelle',
     'tick-video-p':   'À partir de 99 dh',
-    'tick-app':       'Application simple',
+    'tick-app':       'Application de gestion',
     'tick-app-p':     'Prix selon le projet',
     'tick-assoc':     'Associations',
     'tick-assoc-p':   'Site à partir de 99 dh seulement',
@@ -172,9 +172,9 @@ const T = {
     's2-title':  'Vidéo promotionnelle professionnelle',
     's2-desc':   'Une courte vidéo percutante qui présente votre projet et attire de nouveaux clients',
     's2f1': 'Scénario + montage', 's2f2': 'Musique professionnelle', 's2f3': 'Adapté aux réseaux sociaux', 's2f4': 'Révisions gratuites',
-    's3-title':  'Application simple',
-    's3-desc':   'Une application dédiée à votre projet — catalogue, services ou gestion de clients. Simple et facile',
-    's3f1': 'Interface utilisateur simple', 's3f2': 'Compatible Android', 's3f3': 'Gestion de contenu', 's3f4': 'Support technique gratuit 1 mois',
+    's3-title':  'Applications sur mesure pour tous les secteurs',
+    's3-desc':   'Nous créons votre application de gestion — agence de location, restaurant, pharmacie, gestion de stock et plus. Mobile ou Windows',
+    's3f1': '🚗 Location voiture | 🍽️ Restaurant', 's3f2': '💊 Pharmacie / Parapharmacie', 's3f3': '📦 Gestion de stock', 's3f4': '🖥️ Mobile + Bureau',
     's4-title':  'Consultation numérique',
     's4-desc':   'Vous ne savez pas par où commencer ? Contactez-nous — nous analysons votre projet. Premier bilan gratuit',
     's4f1': 'Analyse de votre projet', 's4f2': 'Suggestions pratiques', 's4f3': 'Feuille de route numérique', 's4f4': 'Premier bilan gratuit',
@@ -216,7 +216,7 @@ const T = {
     'contact-cta': 'Démarrer une conversation WhatsApp', 'contact-note': '⚡ Temps de réponse moyen : moins d\'une heure',
     'footer-tag': 'Services numériques — Haute qualité, prix abordable',
     'f-nav': 'Navigation', 'f-services': 'Services', 'f-support': 'Soutenir', 'f-contact': 'Contact',
-    'f-location': 'Maroc 🇲🇦', 'f-copy': '© 2025 nexoraweb — Tous droits réservés',
+    'f-location': 'Belfaa Chtouka Ait Baha 🇲🇦', 'f-copy': '© 2025 nexoraweb — Tous droits réservés',
     'f-charity': '💚 Une partie des bénéfices va à des œuvres caritatives', 'wa-tip': 'Contactez-nous maintenant !',
     'contact-or': 'Ou contactez-nous directement',
     'contact-email-lbl': 'E-mail', 'contact-location-lbl': 'Localisation',
@@ -287,7 +287,7 @@ const T = {
     'tick-site-p':    'From 299 Dh',
     'tick-video':     'Promo video',
     'tick-video-p':   'From 99 Dh',
-    'tick-app':       'Simple app',
+    'tick-app':       'Management app',
     'tick-app-p':     'Price per project',
     'tick-assoc':     'Associations',
     'tick-assoc-p':   'Site from 99 Dh only',
@@ -301,9 +301,9 @@ const T = {
     's2-title':  'Professional Promo Video',
     's2-desc':   'A short, eye-catching video that showcases your project and attracts new clients on WhatsApp and social media',
     's2f1': 'Script + editing', 's2f2': 'Professional music', 's2f3': 'Social media ready', 's2f4': 'Free revisions',
-    's3-title':  'Simple App',
-    's3-desc':   'A custom app for your project — catalogue, services, or client management. Simple and easy to use',
-    's3f1': 'Simple user interface', 's3f2': 'Android compatible', 's3f3': 'Content management', 's3f4': '1 month free tech support',
+    's3-title':  'Custom Apps for Every Business',
+    's3-desc':   'We build a management app tailored exactly to your business — car rental, restaurant, pharmacy, stock management and more. Mobile or Windows',
+    's3f1': '🚗 Car rental | 🍽️ Restaurant', 's3f2': '💊 Pharmacy / Parapharmacy', 's3f3': '📦 Stock management', 's3f4': '🖥️ Mobile + Desktop',
     's4-title':  'Digital Consultation',
     's4-desc':   'Don\'t know where to start? Contact us — we\'ll analyse your project and give you a clear roadmap. First assessment is free',
     's4f1': 'Project analysis', 's4f2': 'Practical suggestions', 's4f3': 'Digital roadmap', 's4f4': 'First assessment free',
@@ -345,7 +345,7 @@ const T = {
     'contact-cta': 'Start a WhatsApp conversation', 'contact-note': '⚡ Average response time: under 1 hour',
     'footer-tag': 'Digital services — High quality at affordable prices',
     'f-nav': 'Navigation', 'f-services': 'Services', 'f-support': 'Support us', 'f-contact': 'Contact',
-    'f-location': 'Morocco 🇲🇦', 'f-copy': '© 2025 nexoraweb — All rights reserved',
+    'f-location': 'Belfaa Chtouka Ait Baha 🇲🇦', 'f-copy': '© 2025 nexoraweb — All rights reserved',
     'f-charity': '💚 Part of profits go to charitable causes', 'wa-tip': 'Contact us now!',
     'contact-or': 'Or contact us directly',
     'contact-email-lbl': 'Email', 'contact-location-lbl': 'Location',
@@ -579,6 +579,123 @@ function initPortfolioTabs() {
   });
 }
 
+/* ── Live viewer counter ──────────────────────────────────── */
+function initViewerCounter() {
+  const el = document.getElementById('live-count');
+  if (!el) return;
+  function next() {
+    const cur = parseInt(el.textContent, 10) || 4;
+    const delta = Math.random() > 0.5 ? 1 : -1;
+    const val = Math.max(1, Math.min(8, cur + delta * (Math.random() > 0.6 ? 2 : 1)));
+    el.textContent = val;
+    setTimeout(next, 18000 + Math.random() * 22000);
+  }
+  el.textContent = Math.floor(Math.random() * 8) + 1;
+  setTimeout(next, 20000 + Math.random() * 15000);
+}
+
+/* ── Blog modal ───────────────────────────────────────────── */
+const blogData = {
+  1: {
+    cat: 'الويب',
+    title: 'أش هو الموقع الإليكتروني؟ وعلاش تحتاجو مشروعك؟',
+    body: `<p>في عالمنا اليوم، الوجود على النت ماشي رفاهية — هو ضرورة. موقع إليكتروني مزيان كيعطي مشداقية لمشروعك، كيخلي كليانتك يثقو فيك أكثر، وكيفتح ليك أبواب جديدة للوصول لجمهور أوسع.</p>
+    <p>الموقع الإليكتروني هو بمثابة الواجهة الرقمية الخاصة بيك. هو المكان لي كيقدر الناس يتعرفو فيه على خدماتك أو منتوجاتك، يتواصلو معاك، ويأخذو فكرة واضحة على هويتك وعلاش تقدم. على عكس السوشيال ميديا، الموقع كيعطيك تحكم كامل في المحتوى والشكل وطريقة عرض المعلومات ديالك.</p>
+    <p>وجود موقع إليكتروني كيساعد مشروعك يخدم 24 ساعة في اليوم، 7 أيام في الأسبوع. حتى ملي تكون غير متصل، يمكن للزوار يتصفحو خدماتك، يقراو معلوماتك، وربما يتخذو قرار الشراء أو التواصل معاك. هذا معناه فرص أكبر بلا مجهود إضافي مستمر.</p>
+    <p>كذلك الموقع كيعطيك ميزة التميز عن المنافسين. بزاف مشاريع صغيرة ما كتهتمش بإنشاء موقع احترافي، وهنا كتجي فرصتك تبرز وتظهر بشكل أكثر جدية وتنظيم.</p>
+    <p>ولا تنسا أن الموقع الإليكتروني كيعزز من حضورك في محركات البحث مثل Google، مما كيساعد الكليانات المحتملين يلقاوك بسهولة.</p>`
+  },
+  2: {
+    cat: 'الفيديو',
+    title: 'الفيديو الإشهاري: سلاحك السري باش تزيد مبيعاتك',
+    body: `<p>الدراسات كتوضح بلي الفيديو كيزيد التفاعل بنسبة 80٪. لأن الناس تحب تشوف أكثر ما تقرأ، وكيفضلو المحتوى السريع والواضح لي كيوصل الفكرة في ثوانٍ قليلة.</p>
+    <p>الفيديو الإشهاري ماشي غير وسيلة عرض، بل هو أداة قوية للتأثير والإقناع. من خلال فيديو قصير، يمكنك تشرح خدمتك، تعرض منتوجك، وتبني علاقة مباشرة مع جمهورك. الصورة المتحركة مع الصوت كتخلق تجربة أكثر فاعلية، وكتخلي الرسالة تبقى في بال المشاهد لمدة أطول.</p>
+    <p>كذلك الفيديو كيساعد على تبسيط الأفكار المعقدة. بدل كتابة شرح طويل، يمكنك تقدم نفس الفكرة بطريقة مرئية وسهلة الفهم، مما كيزيد من فرص تفاعل المستخدم واتخاذه قرار الشراء.</p>
+    <p>من أبرز مزايا الفيديو أيضاً أنه قابل للمشاركة بشكل كبير، خاصة على منصات مثل Instagram وTikTok، حيث يمكن لفيديو واحد يوصل لآلاف الناس في وقت قصير.</p>
+    <p><strong>باش تحقق أحسن النتائج، خصنا الفيديو:</strong></p>
+    <ul style="margin:.5rem 0 1rem 1.5rem;line-height:2">
+      <li>قصير وجذاب من أول ثوانٍ</li>
+      <li>واضح الرسالة</li>
+      <li>عالي الجودة من حيث الصورة والصوت</li>
+      <li>يحتوي على دعوة لاتخاذ إجراء (Call to Action)</li>
+    </ul>`
+  },
+  3: {
+    cat: 'الستارتاب',
+    title: 'الحلول الرقمية للمشاريع الصغيرة — من أين تبدأ؟',
+    body: `<p>صاحب مشروع صغير، مش محتاج تصرف الكثير باش تكون حاضر على النت. كاينين حلول ذكية تناسب ميزانيتك، وتنطلق بداية مزيانة بلا تعقيد أو تكاليف كبيرة.</p>
+    <p>أولى خطوة في بناء حضور أساسي واضح هو إنشاء موقع إليكتروني بسيط يعرض خدماتك أو منتوجاتك، معلومات التواصل، ولمحة عن مشروعك.</p>
+    <p>بعد ذلك، كيجي دور السوشيال ميديا. التواجد على منصات مثل Instagram وFacebook كيساعدك توصل لجمهورك وتتفاعل معاه بشكل مباشر. السر هنا ماشي غير في التواجد، بل في نشر محتوى مميز وجذاب بشكل منتظم.</p>
+    <p>من الحلول المهمة أيضاً: الهوية البصرية. شعار بسيط، ألوان متناسقة، وطريقة عرض موحدة كتعطي الطابع الاحترافي حتى إذا كان مشروعك صغير. هاد التفاصيل الصغيرة كتصنع فرق كبير في نظر الكليانات.</p>
+    <p>ولا تنسا قوة المحتوى. كتابة منشورات جيدة، تصوير فيديوهات قصيرة، أو مشاركة تجارب الكليانات يمكن يعزز ثقة الناس بيك.</p>
+    <p><strong>الخلاصة:</strong> النجاح الرقمي ما يعتمدش على حجم الميزانية، بل على حسن التخطيط والاستمرارية. ابدأ بما هو متاح، وطور مشروعك مع الوقت.</p>`
+  },
+  4: {
+    cat: 'السوشيال ميديا',
+    title: 'السوشيال ميديا: كيفاش تستثمر فيها باش تكبر مشروعك؟',
+    body: `<p>Instagram، Facebook، TikTok — فين يكون جمهورك، خصك تكون أنت. لكن مجرد التواجد ما يكفيش، المحتوى العشوائي ما كيجيبش نتائج حقيقية. الاحترافية هي الفارق بين حساب عادي وحساب لمشروع ناجح.</p>
+    <p>السوشيال ميديا اليوم ماشي غير مكان للترفيه، بل هي أداة قوية للتسويق وبناء العلامة التجارية. أي مشروع صغير يقدر يكبر بسرعة إذا عرف كيفاش يستغلها بطريقة صحيحة.</p>
+    <p>أولى خطوة هو تحديد الهدف: واش بغيت تزيد المبيعات؟ تبني جمهور؟ تعرف الناس بالخدمة ديالك؟ من بعد الهدف، كتتجه لمرحلة إنشاء محتوى واضح وموجه.</p>
+    <p><strong>المحتوى هو الملك. يمكن يكون:</strong></p>
+    <ul style="margin:.5rem 0 1rem 1.5rem;line-height:2">
+      <li>صور احترافية للمنتوجات</li>
+      <li>فيديوهات قصيرة تبرز الخدمة</li>
+      <li>نصائح مرتبطة بمجالك</li>
+    </ul>
+    <p>كذلك التفاعل مع الجمهور ضروري جداً. الرد على التعليقات، الرسائل، وطرح الأسئلة كيبني علاقة ثقة مع المتابعين، ويحولهم من مجرد مشاهدين لكليانات محتملين.</p>
+    <p>ولا تنسا الإعلانات المدفوعة، حيث حتى بميزانية صغيرة، تقدر توصل لعدد كبير من الناس المستهدفين بدقة.</p>`
+  },
+  5: {
+    cat: 'التطبيقات',
+    title: 'تطبيق خاص بمشروعك: رفاهية ولا ضرورة في 2025؟',
+    body: `<p>كثيرون كيعتقدو بلي التطبيق يمكن يكون غير ضروري. لكن في عالم كلشي كيخدم تقريباً بالهاتف، التطبيق أصبح أداة قوية يمكن تغير طريقة تواصلك مع كليانتك بشكل جذري.</p>
+    <p>في 2025، الهاتف هو الوسيلة الأولى لي كيعتمد عليها الناس للشراء، البحث، والتفاعل مع العلامات التجارية. لذلك، وجود تطبيق خاص بمشروعك لم يعد مجرد رفاهية، بل أصبح خطوة استراتيجية قوية للبناء في المنافسة.</p>
+    <p>التطبيق كيمنح مشروعك تجربة استخدام أسرع وأسهل. بدل الدخول لموقع إليكتروني في كل مرة، يمكن للكليان يوصل لخدماتك بضغطة واحدة فقط. هاد البساطة في الوصول كتزيد من فرص التفاعل والشراء.</p>
+    <p>كذلك التطبيق كيساعدك تبني علاقة أولى مع الكليانات من خلال الإشعارات الفورية (Push Notifications)، لي كتمكنك من إرسال عروض، تحديثات، أو أخبار مهمة مباشرة لهاتف المستخدم.</p>
+    <p>حتى المشاريع الصغيرة اليوم يمكنها تستافد من حلول بسيطة وبتقنية معقولة، مثل التطبيقات الخفيفة أو تطبيقات الويب التقدمية (PWA)، لي كتعطي تجربة مشابهة للتطبيق التقليدي بلا تكلفة كبيرة.</p>
+    <p><strong>في النهاية، السؤال ما عادش: هل أحتاج تطبيقاً؟ بل أصبح: كيفاش نستخدم التطبيق نطور مشروعي ونزيد نجاحه.</strong></p>`
+  },
+  6: {
+    cat: 'الاستراتيجية',
+    title: 'كيفاش تختار الخدمة الرقمية المناسبة لمشروعك؟',
+    body: `<p>موقع، فيديو، تطبيق، سوشيال ميديا — مش كل مشروع يحتاج كلشي في نفس الوقت. وهذه من أكثر الأخطاء لي كيوقع فيها أصحاب المشاريع في البداية: محاولة بناء كل شيء دفعة واحدة بدون خطة واضحة.</p>
+    <p>السر الحقيقي هو اختيار الأولويات الصحيحة حسب مرحلة مشروعك وميزانيتك وأهدافك.</p>
+    <p><strong>أولاً، حدد الهدف دائماً:</strong></p>
+    <ul style="margin:.5rem 0 1rem 1.5rem;line-height:2">
+      <li>واش بغيت تزيد المبيعات؟</li>
+      <li>ولا تبني جمهور؟</li>
+      <li>ولا تعرف الناس بالخدمة ديالك؟</li>
+    </ul>
+    <p>إذا كنت في البداية، غالباً أحسن خطوة هي إنشاء أساس بسيط مثل موقع إليكتروني أو صفحة تعريفية. وجودك على النت عبر موقع كيعطيك مصداقية ويخلي الناس تعرف مشروعك بسرعة.</p>
+    <p>بعد ذلك، كيجي دور المحتوى الرئيسي. الفيديوهات الإشهارية كتساعدك توصل رسالتك بسرعة وتزيد التفاعل، خصوصاً على منصات مثل TikTok وInstagram.</p>
+    <p>أما تطبيق خاص بالمشروع، فهو خطوة متقدمة أكثر. ما تحتاجوش في البداية إلا إذا كان مشروعك يعتمد على طلبات متكررة أو خدمة مميزة.</p>
+    <p><strong>القاعدة الذهبية:</strong> ابدأ بالأهم، ثم طورها تدريجياً. ركز على واحدة أو اثنتين وأحقق فيهما نتائج جيدة، ثم وسع حضورك الرقمي.</p>`
+  }
+};
+
+function openBlogModal(id) {
+  const art = blogData[id];
+  if (!art) return;
+  const overlay = document.getElementById('blog-modal-overlay');
+  const content = document.getElementById('blog-modal-content');
+  content.innerHTML = `
+    <span class="bm-cat">${art.cat}</span>
+    <h2>${art.title}</h2>
+    ${art.body}
+    <div class="bm-cta">
+      <a href="https://wa.me/212772396582" target="_blank" class="btn btn-wa">
+        <i class="fab fa-whatsapp"></i> تواصل معانا دابا
+      </a>
+    </div>`;
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeBlogModal() {
+  document.getElementById('blog-modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
 /* ── Init ─────────────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
   const saved = localStorage.getItem('digipro-lang') || 'ar';
@@ -590,4 +707,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initPortfolioTabs();
   initContactForm();
+  initViewerCounter();
 });
